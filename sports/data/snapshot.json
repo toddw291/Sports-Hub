@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T18:53:42.751Z",
+  "updatedAt": "2026-11-29T19:12:53.359Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -110,6 +110,12 @@
           "reason": "Hamstring"
         },
         {
+          "name": "Shane Buechele",
+          "position": "QB",
+          "status": "Out",
+          "reason": "Coach's Decision"
+        },
+        {
           "name": "Will Mallory",
           "position": "TE",
           "status": "Out",
@@ -126,18 +132,6 @@
           "position": "LB",
           "status": "IR",
           "reason": "Wrist"
-        },
-        {
-          "name": "Cam Taylor-Britt",
-          "position": "CB",
-          "status": "Questionable",
-          "reason": "Groin"
-        },
-        {
-          "name": "Drew Ogletree",
-          "position": "TE",
-          "status": "Questionable",
-          "reason": "Knee"
         },
         {
           "name": "Daniel Jones",
@@ -161,10 +155,10 @@
       "nextGame": {
         "id": "401873088",
         "start": "2026-11-29T18:00Z",
-        "status": "scheduled",
-        "detail": "11/29 - 1:00 PM EST",
+        "status": "in",
+        "detail": "4:53 - 2nd",
         "timeValid": true,
-        "phase": null,
+        "phase": "In progress",
         "venue": "Lucas Oil Stadium",
         "broadcast": "Fox",
         "neutralSite": false,
@@ -173,7 +167,7 @@
           "abbr": "IND",
           "name": "Indianapolis Colts",
           "shortName": "Colts",
-          "score": null,
+          "score": "13",
           "winner": false,
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
         },
@@ -182,7 +176,7 @@
           "abbr": "NYG",
           "name": "New York Giants",
           "shortName": "Giants",
-          "score": null,
+          "score": "20",
           "winner": false,
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
         },
@@ -674,10 +668,10 @@
         {
           "id": "401873088",
           "start": "2026-11-29T18:00Z",
-          "status": "scheduled",
-          "detail": "11/29 - 1:00 PM EST",
+          "status": "in",
+          "detail": "4:53 - 2nd",
           "timeValid": true,
-          "phase": null,
+          "phase": "In progress",
           "venue": "Lucas Oil Stadium",
           "broadcast": "Fox",
           "neutralSite": false,
@@ -686,7 +680,7 @@
             "abbr": "IND",
             "name": "Indianapolis Colts",
             "shortName": "Colts",
-            "score": null,
+            "score": "13",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
           },
@@ -695,7 +689,7 @@
             "abbr": "NYG",
             "name": "New York Giants",
             "shortName": "Giants",
-            "score": null,
+            "score": "20",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
           },
@@ -861,11 +855,11 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "6-13",
+      "record": "6-14",
       "wins": 6,
-      "losses": 13,
+      "losses": 14,
       "ties": 0,
-      "streak": "L1",
+      "streak": "L2",
       "seed": "12",
       "standingName": "Central",
       "conference": "Eastern Conference",
@@ -874,12 +868,12 @@
           "abbr": "MIL",
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
-          "wins": 2,
+          "wins": 3,
           "losses": 18,
           "ties": null,
-          "pct": ".100",
-          "streak": "L2",
-          "diff": "-227",
+          "pct": ".143",
+          "streak": "W1",
+          "diff": "-219",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -889,11 +883,11 @@
           "name": "Pacers",
           "fullName": "Indiana Pacers",
           "wins": 6,
-          "losses": 13,
+          "losses": 14,
           "ties": null,
-          "pct": ".316",
-          "streak": "L1",
-          "diff": "-84",
+          "pct": ".300",
+          "streak": "L2",
+          "diff": "-85",
           "seed": "12",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "ours": true
@@ -902,13 +896,13 @@
           "abbr": "CHI",
           "name": "Bulls",
           "fullName": "Chicago Bulls",
-          "wins": 6,
+          "wins": 7,
           "losses": 12,
           "ties": null,
-          "pct": ".333",
-          "streak": "W2",
-          "diff": "-111",
-          "seed": "11",
+          "pct": ".368",
+          "streak": "W3",
+          "diff": "-110",
+          "seed": "10",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
         },
@@ -951,16 +945,22 @@
           "reason": "Knee"
         },
         {
-          "name": "T.J. McConnell",
+          "name": "Johnny Furphy",
           "position": "G",
           "status": "Out",
-          "reason": "Hamstring"
+          "reason": "Knee"
         },
         {
           "name": "Tyrese Haliburton",
           "position": "G",
           "status": "Out",
           "reason": "Hamstring"
+        },
+        {
+          "name": "Quenton Jackson",
+          "position": "G",
+          "status": "Day-to-day",
+          "reason": "Personal"
         },
         {
           "name": "Andrew Nembhard",
@@ -979,26 +979,32 @@
           "position": "F",
           "status": "Active",
           "reason": null
+        },
+        {
+          "name": "T.J. McConnell",
+          "position": "G",
+          "status": "Active",
+          "reason": null
         }
       ],
       "nextGame": {
-        "id": "401910048",
-        "start": "2026-11-29T01:00Z",
+        "id": "401910068",
+        "start": "2026-12-02T00:00Z",
         "status": "scheduled",
-        "detail": "11/28 - 8:00 PM EST",
+        "detail": "12/1 - 7:00 PM EST",
         "timeValid": true,
-        "phase": "Pregame",
-        "venue": "United Center",
-        "broadcast": "DAZN IND",
+        "phase": null,
+        "venue": "Rocket Arena",
+        "broadcast": "DAZN CLE",
         "neutralSite": false,
         "home": {
-          "id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls",
-          "shortName": "Bulls",
+          "id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Cavaliers",
+          "shortName": "Cavaliers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
         },
         "away": {
           "id": "11",
@@ -1007,11 +1013,41 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401910048",
+          "start": "2026-11-29T01:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "United Center",
+          "broadcast": "DAZN IND",
+          "neutralSite": false,
+          "home": {
+            "id": "4",
+            "abbr": "CHI",
+            "name": "Chicago Bulls",
+            "shortName": "Bulls",
+            "score": "108",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "107",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401909328",
           "start": "2026-11-28T00:30Z",
@@ -1131,36 +1167,6 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
-        },
-        {
-          "id": "401910008",
-          "start": "2026-11-19T00:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Gainbridge Fieldhouse",
-          "broadcast": "DAZN IND",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "104",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "away": {
-            "id": "10",
-            "abbr": "HOU",
-            "name": "Houston Rockets",
-            "shortName": "Rockets",
-            "score": "119",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png"
-          },
-          "ours": "home"
         }
       ],
       "schedule": [
@@ -1737,10 +1743,10 @@
         {
           "id": "401910048",
           "start": "2026-11-29T01:00Z",
-          "status": "scheduled",
-          "detail": "11/28 - 8:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "United Center",
           "broadcast": "DAZN IND",
           "neutralSite": false,
@@ -1749,18 +1755,18 @@
             "abbr": "CHI",
             "name": "Chicago Bulls",
             "shortName": "Bulls",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
+            "score": "108",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png"
           },
           "away": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
+            "score": "107",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -1832,7 +1838,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "Peacock",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -1862,7 +1868,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Capital One Arena",
-          "broadcast": null,
+          "broadcast": "MNMT",
           "neutralSite": false,
           "home": {
             "id": "27",
@@ -3715,7 +3721,7 @@
         }
       ],
       "byeWeek": null,
-      "seasonState": "Offseason",
+      "seasonState": "Regular season",
       "availability": [
         {
           "name": "Blake Dunn",
@@ -8727,8 +8733,8 @@
           ]
         },
         {
-          "id": "401933597",
-          "weightClass": "Heavyweight",
+          "id": "401936244",
+          "weightClass": "Featherweight",
           "status": "scheduled",
           "detail": "12/5 - 1:00 PM EST",
           "method": null,
@@ -8738,18 +8744,18 @@
           "card": "main",
           "fighters": [
             {
-              "name": "Serghei Spivac",
-              "record": "18-7-0",
+              "name": "Gabriel Santos",
+              "record": "12-2-0",
               "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
-              "country": "Moldova"
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+              "country": "Brazil"
             },
             {
-              "name": "Mario Pinto",
-              "record": "13-0-0",
+              "name": "Luke Riley",
+              "record": "14-0-0",
               "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-              "country": "Portugal"
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+              "country": "England"
             }
           ]
         },
@@ -8835,33 +8841,6 @@
           ]
         },
         {
-          "id": "401933601",
-          "weightClass": "Flyweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
-          "note": null,
-          "mainEvent": false,
-          "card": "prelim",
-          "fighters": [
-            {
-              "name": "Bruno Silva",
-              "record": "15-9-2",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-              "country": "Brazil"
-            },
-            {
-              "name": "Jafel Filho",
-              "record": "17-5-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-              "country": "Brazil"
-            }
-          ]
-        },
-        {
           "id": "401933602",
           "weightClass": "Light Heavyweight",
           "status": "scheduled",
@@ -8885,87 +8864,6 @@
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
               "country": "Russia"
-            }
-          ]
-        },
-        {
-          "id": "401933603",
-          "weightClass": "Middleweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
-          "note": null,
-          "mainEvent": false,
-          "card": "prelim",
-          "fighters": [
-            {
-              "name": "JunYong Park",
-              "record": "19-7-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
-              "country": "South Korea"
-            },
-            {
-              "name": "Marco Tulio",
-              "record": "14-3-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-              "country": "Brazil"
-            }
-          ]
-        },
-        {
-          "id": "401933604",
-          "weightClass": "Bantamweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
-          "note": null,
-          "mainEvent": false,
-          "card": "prelim",
-          "fighters": [
-            {
-              "name": "Mehemmedeli Osmanli",
-              "record": "12-2-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
-              "country": "Azerbaijan"
-            },
-            {
-              "name": "Pavel Andrusca",
-              "record": "9-0-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
-              "country": "Moldova"
-            }
-          ]
-        },
-        {
-          "id": "401933605",
-          "weightClass": "Middleweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
-          "note": null,
-          "mainEvent": false,
-          "card": "prelim",
-          "fighters": [
-            {
-              "name": "Matthieu Letho Duclos",
-              "record": "11-3-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-              "country": "France"
-            },
-            {
-              "name": "Modestino Rodrigues",
-              "record": "8-1-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-              "country": "Brazil"
             }
           ]
         },
@@ -8997,33 +8895,6 @@
           ]
         },
         {
-          "id": "401936244",
-          "weightClass": "Featherweight",
-          "status": "scheduled",
-          "detail": "12/5 - 1:00 PM EST",
-          "method": null,
-          "finish": null,
-          "note": null,
-          "mainEvent": false,
-          "card": "prelim",
-          "fighters": [
-            {
-              "name": "Gabriel Santos",
-              "record": "12-2-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-              "country": "Brazil"
-            },
-            {
-              "name": "Luke Riley",
-              "record": "14-0-0",
-              "winner": false,
-              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-              "country": "England"
-            }
-          ]
-        },
-        {
           "id": "401936473",
           "weightClass": "Lightweight",
           "status": "scheduled",
@@ -9047,6 +8918,141 @@
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
+            }
+          ]
+        },
+        {
+          "id": "401933605",
+          "weightClass": "Middleweight",
+          "status": "scheduled",
+          "detail": "12/5 - 10:00 AM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "Matthieu Letho Duclos",
+              "record": "11-3-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+              "country": "France"
+            },
+            {
+              "name": "Modestino Rodrigues",
+              "record": "8-1-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+              "country": "Brazil"
+            }
+          ]
+        },
+        {
+          "id": "401933601",
+          "weightClass": "Flyweight",
+          "status": "scheduled",
+          "detail": "12/5 - 10:00 AM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "Bruno Silva",
+              "record": "15-9-2",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+              "country": "Brazil"
+            },
+            {
+              "name": "Jafel Filho",
+              "record": "17-5-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+              "country": "Brazil"
+            }
+          ]
+        },
+        {
+          "id": "401933604",
+          "weightClass": "Bantamweight",
+          "status": "scheduled",
+          "detail": "12/5 - 10:00 AM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "Mehemmedeli Osmanli",
+              "record": "13-2-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
+              "country": "Azerbaijan"
+            },
+            {
+              "name": "Pavel Andrusca",
+              "record": "9-0-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
+              "country": "Moldova"
+            }
+          ]
+        },
+        {
+          "id": "401933603",
+          "weightClass": "Middleweight",
+          "status": "scheduled",
+          "detail": "12/5 - 10:00 AM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "JunYong Park",
+              "record": "19-7-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
+              "country": "South Korea"
+            },
+            {
+              "name": "Marco Tulio",
+              "record": "14-3-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+              "country": "Brazil"
+            }
+          ]
+        },
+        {
+          "id": "401933597",
+          "weightClass": "Heavyweight",
+          "status": "scheduled",
+          "detail": "12/5 - 10:00 AM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "Serghei Spivac",
+              "record": "18-7-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
+              "country": "Moldova"
+            },
+            {
+              "name": "Mario Pinto",
+              "record": "13-0-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+              "country": "Portugal"
             }
           ]
         }
@@ -13462,8 +13468,8 @@
             ]
           },
           {
-            "id": "401933597",
-            "weightClass": "Heavyweight",
+            "id": "401936244",
+            "weightClass": "Featherweight",
             "status": "scheduled",
             "detail": "12/5 - 1:00 PM EST",
             "method": null,
@@ -13473,18 +13479,18 @@
             "card": "main",
             "fighters": [
               {
-                "name": "Serghei Spivac",
-                "record": "18-7-0",
+                "name": "Gabriel Santos",
+                "record": "12-2-0",
                 "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
-                "country": "Moldova"
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
               },
               {
-                "name": "Mario Pinto",
-                "record": "13-0-0",
+                "name": "Luke Riley",
+                "record": "14-0-0",
                 "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
-                "country": "Portugal"
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+                "country": "England"
               }
             ]
           },
@@ -13570,33 +13576,6 @@
             ]
           },
           {
-            "id": "401933601",
-            "weightClass": "Flyweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Bruno Silva",
-                "record": "15-9-2",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              },
-              {
-                "name": "Jafel Filho",
-                "record": "17-5-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              }
-            ]
-          },
-          {
             "id": "401933602",
             "weightClass": "Light Heavyweight",
             "status": "scheduled",
@@ -13620,87 +13599,6 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
                 "country": "Russia"
-              }
-            ]
-          },
-          {
-            "id": "401933603",
-            "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "JunYong Park",
-                "record": "19-7-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
-                "country": "South Korea"
-              },
-              {
-                "name": "Marco Tulio",
-                "record": "14-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              }
-            ]
-          },
-          {
-            "id": "401933604",
-            "weightClass": "Bantamweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Mehemmedeli Osmanli",
-                "record": "12-2-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
-                "country": "Azerbaijan"
-              },
-              {
-                "name": "Pavel Andrusca",
-                "record": "9-0-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
-                "country": "Moldova"
-              }
-            ]
-          },
-          {
-            "id": "401933605",
-            "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Matthieu Letho Duclos",
-                "record": "11-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-                "country": "France"
-              },
-              {
-                "name": "Modestino Rodrigues",
-                "record": "8-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
               }
             ]
           },
@@ -13732,33 +13630,6 @@
             ]
           },
           {
-            "id": "401936244",
-            "weightClass": "Featherweight",
-            "status": "scheduled",
-            "detail": "12/5 - 1:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Gabriel Santos",
-                "record": "12-2-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              },
-              {
-                "name": "Luke Riley",
-                "record": "14-0-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-                "country": "England"
-              }
-            ]
-          },
-          {
             "id": "401936473",
             "weightClass": "Lightweight",
             "status": "scheduled",
@@ -13782,6 +13653,141 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
+              }
+            ]
+          },
+          {
+            "id": "401933605",
+            "weightClass": "Middleweight",
+            "status": "scheduled",
+            "detail": "12/5 - 10:00 AM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Matthieu Letho Duclos",
+                "record": "11-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
+                "country": "France"
+              },
+              {
+                "name": "Modestino Rodrigues",
+                "record": "8-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              }
+            ]
+          },
+          {
+            "id": "401933601",
+            "weightClass": "Flyweight",
+            "status": "scheduled",
+            "detail": "12/5 - 10:00 AM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Bruno Silva",
+                "record": "15-9-2",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              },
+              {
+                "name": "Jafel Filho",
+                "record": "17-5-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              }
+            ]
+          },
+          {
+            "id": "401933604",
+            "weightClass": "Bantamweight",
+            "status": "scheduled",
+            "detail": "12/5 - 10:00 AM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Mehemmedeli Osmanli",
+                "record": "13-2-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
+                "country": "Azerbaijan"
+              },
+              {
+                "name": "Pavel Andrusca",
+                "record": "9-0-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
+                "country": "Moldova"
+              }
+            ]
+          },
+          {
+            "id": "401933603",
+            "weightClass": "Middleweight",
+            "status": "scheduled",
+            "detail": "12/5 - 10:00 AM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "JunYong Park",
+                "record": "19-7-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
+                "country": "South Korea"
+              },
+              {
+                "name": "Marco Tulio",
+                "record": "14-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              }
+            ]
+          },
+          {
+            "id": "401933597",
+            "weightClass": "Heavyweight",
+            "status": "scheduled",
+            "detail": "12/5 - 10:00 AM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Serghei Spivac",
+                "record": "18-7-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
+                "country": "Moldova"
+              },
+              {
+                "name": "Mario Pinto",
+                "record": "13-0-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/por.png",
+                "country": "Portugal"
               }
             ]
           }
@@ -13961,33 +13967,6 @@
             ]
           },
           {
-            "id": "401936140",
-            "weightClass": "Flyweight",
-            "status": "scheduled",
-            "detail": "12/12 - 5:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Roque Conceição",
-                "record": "12-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              },
-              {
-                "name": "Nilson Rojas",
-                "record": "9-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
-                "country": "Chile"
-              }
-            ]
-          },
-          {
             "id": "401936998",
             "weightClass": "W Bantamweight",
             "status": "scheduled",
@@ -14013,6 +13992,33 @@
                 "country": "New Zealand"
               }
             ]
+          },
+          {
+            "id": "401936140",
+            "weightClass": "Flyweight",
+            "status": "scheduled",
+            "detail": "12/12 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Roque Conceição",
+                "record": "12-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              },
+              {
+                "name": "Nilson Rojas",
+                "record": "9-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+                "country": "Chile"
+              }
+            ]
           }
         ]
       },
@@ -14020,7 +14026,7 @@
         "id": "600062421",
         "name": "UFC Fight Night: Rodriguez vs. Garcia",
         "shortName": "UFC Fight Night",
-        "start": "2027-01-16T23:00Z",
+        "start": "2027-01-16T22:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -14382,9 +14388,9 @@
       },
       {
         "id": "600062900",
-        "name": "UFC Fight Night: Bonfim vs. Brady",
+        "name": "UFC Fight Night: Brady vs. Bonfim",
         "shortName": "UFC Fight Night",
-        "start": "2027-01-23T23:00Z",
+        "start": "2027-01-23T22:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -14422,7 +14428,7 @@
             "id": "401934438",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "1/23 - 6:00 PM EST",
+            "detail": "1/23 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14963,7 +14969,7 @@
         "id": "600062901",
         "name": "UFC Fight Night: Pyfer vs. Nickal",
         "shortName": "UFC Fight Night",
-        "start": "2027-02-13T23:00Z",
+        "start": "2027-02-13T20:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -14974,7 +14980,7 @@
             "id": "401934439",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/13 - 8:00 PM EST",
+            "detail": "2/13 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -15001,7 +15007,7 @@
             "id": "401934440",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "2/13 - 6:00 PM EST",
+            "detail": "2/13 - 3:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -15030,7 +15036,7 @@
         "id": "600062902",
         "name": "UFC 337",
         "shortName": "UFC 337",
-        "start": "2027-02-20T23:00Z",
+        "start": "2027-02-20T22:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -15041,7 +15047,7 @@
             "id": "401934441",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "2/20 - 10:00 PM EST",
+            "detail": "2/20 - 9:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -15068,7 +15074,7 @@
             "id": "401934442",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "2/20 - 8:00 PM EST",
+            "detail": "2/20 - 7:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -15095,7 +15101,7 @@
             "id": "401934443",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "2/20 - 6:00 PM EST",
+            "detail": "2/20 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
