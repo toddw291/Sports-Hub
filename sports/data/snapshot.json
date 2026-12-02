@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T00:02:36.632Z",
+  "updatedAt": "2026-12-02T08:56:19.699Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -83,7 +83,7 @@
         }
       ],
       "byeWeek": 13,
-      "seasonState": "Regular season",
+      "seasonState": "Bye",
       "availability": [
         {
           "name": "Charvarius Ward",
@@ -200,7 +200,7 @@
             "shortName": "Colts",
             "score": "30",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
           },
           "away": {
             "id": "19",
@@ -209,7 +209,7 @@
             "shortName": "Giants",
             "score": "34",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
           },
           "ours": "home"
         },
@@ -682,7 +682,7 @@
             "shortName": "Colts",
             "score": "30",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
           },
           "away": {
             "id": "19",
@@ -691,7 +691,7 @@
             "shortName": "Giants",
             "score": "34",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png"
           },
           "ours": "home"
         },
@@ -855,12 +855,12 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "6-14",
-      "wins": 6,
+      "record": "7-14",
+      "wins": 7,
       "losses": 14,
       "ties": 0,
-      "streak": "L2",
-      "seed": "12",
+      "streak": "W1",
+      "seed": "11",
       "standingName": "Central",
       "conference": "Eastern Conference",
       "standings": [
@@ -868,12 +868,12 @@
           "abbr": "MIL",
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
-          "wins": 3,
+          "wins": 4,
           "losses": 18,
           "ties": null,
-          "pct": ".143",
-          "streak": "W1",
-          "diff": "-219",
+          "pct": ".182",
+          "streak": "W2",
+          "diff": "-212",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -882,13 +882,13 @@
           "abbr": "IND",
           "name": "Pacers",
           "fullName": "Indiana Pacers",
-          "wins": 6,
+          "wins": 7,
           "losses": 14,
           "ties": null,
-          "pct": ".300",
-          "streak": "L2",
-          "diff": "-85",
-          "seed": "12",
+          "pct": ".333",
+          "streak": "W1",
+          "diff": "-68",
+          "seed": "11",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "ours": true
         },
@@ -896,12 +896,12 @@
           "abbr": "CHI",
           "name": "Bulls",
           "fullName": "Chicago Bulls",
-          "wins": 7,
+          "wins": 8,
           "losses": 12,
           "ties": null,
-          "pct": ".368",
-          "streak": "W3",
-          "diff": "-110",
+          "pct": ".400",
+          "streak": "W4",
+          "diff": "-104",
           "seed": "10",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
@@ -911,11 +911,11 @@
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
           "wins": 9,
-          "losses": 11,
+          "losses": 12,
           "ties": null,
-          "pct": ".450",
-          "streak": "L3",
-          "diff": "+2",
+          "pct": ".429",
+          "streak": "L4",
+          "diff": "-15",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
@@ -924,12 +924,12 @@
           "abbr": "DET",
           "name": "Pistons",
           "fullName": "Detroit Pistons",
-          "wins": 12,
+          "wins": 13,
           "losses": 7,
           "ties": null,
-          "pct": ".632",
-          "streak": "L1",
-          "diff": "+103",
+          "pct": ".650",
+          "streak": "W1",
+          "diff": "+116",
           "seed": "3",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
@@ -954,13 +954,7 @@
           "name": "Tyrese Haliburton",
           "position": "G",
           "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Hamstring"
+          "reason": "Rest"
         },
         {
           "name": "Andrew Nembhard",
@@ -979,26 +973,32 @@
           "position": "F",
           "status": "Active",
           "reason": null
+        },
+        {
+          "name": "T.J. McConnell",
+          "position": "G",
+          "status": "Active",
+          "reason": null
         }
       ],
       "nextGame": {
-        "id": "401910068",
-        "start": "2026-12-02T00:00Z",
+        "id": "401910085",
+        "start": "2026-12-03T01:00Z",
         "status": "scheduled",
-        "detail": "12/1 - 7:00 PM EST",
+        "detail": "12/2 - 8:00 PM EST",
         "timeValid": true,
-        "phase": null,
-        "venue": "Rocket Arena",
-        "broadcast": "DAZN CLE",
+        "phase": "Pregame",
+        "venue": "State Farm Arena",
+        "broadcast": null,
         "neutralSite": false,
         "home": {
-          "id": "5",
-          "abbr": "CLE",
-          "name": "Cleveland Cavaliers",
-          "shortName": "Cavaliers",
+          "id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks",
+          "shortName": "Hawks",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
         },
         "away": {
           "id": "11",
@@ -1012,6 +1012,36 @@
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401910068",
+          "start": "2026-12-02T00:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Rocket Arena",
+          "broadcast": "DAZN CLE",
+          "neutralSite": false,
+          "home": {
+            "id": "5",
+            "abbr": "CLE",
+            "name": "Cleveland Cavaliers",
+            "shortName": "Cavaliers",
+            "score": "107",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "124",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401910048",
           "start": "2026-11-29T01:00Z",
@@ -1127,36 +1157,6 @@
             "name": "Indiana Pacers",
             "shortName": "Pacers",
             "score": "106",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "ours": "away"
-        },
-        {
-          "id": "401909307",
-          "start": "2026-11-21T00:30Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Rocket Arena",
-          "broadcast": "DAZN CLE",
-          "neutralSite": false,
-          "home": {
-            "id": "5",
-            "abbr": "CLE",
-            "name": "Cleveland Cavaliers",
-            "shortName": "Cavaliers",
-            "score": "128",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
-          },
-          "away": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "119",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
@@ -1767,8 +1767,8 @@
         {
           "id": "401910068",
           "start": "2026-12-02T00:00Z",
-          "status": "scheduled",
-          "detail": "12/1 - 7:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
           "phase": null,
           "venue": "Rocket Arena",
@@ -1779,18 +1779,18 @@
             "abbr": "CLE",
             "name": "Cleveland Cavaliers",
             "shortName": "Cavaliers",
-            "score": null,
+            "score": "107",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
           },
           "away": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+            "score": "124",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
           "ours": "away"
         },
@@ -1800,7 +1800,7 @@
           "status": "scheduled",
           "detail": "12/2 - 8:00 PM EST",
           "timeValid": true,
-          "phase": null,
+          "phase": "Pregame",
           "venue": "State Farm Arena",
           "broadcast": null,
           "neutralSite": false,
@@ -3730,6 +3730,12 @@
           "reason": "Shoulder"
         },
         {
+          "name": "Frankie Montas",
+          "position": "SP",
+          "status": "Out",
+          "reason": "Elbow"
+        },
+        {
           "name": "Hunter Greene",
           "position": "SP",
           "status": "Out",
@@ -4124,10 +4130,10 @@
         },
         {
           "id": "401893936",
-          "start": "2027-04-07T04:00Z",
+          "start": "2027-04-07T17:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/7 - 1:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Citi Field",
           "broadcast": "MLB.TV",
@@ -4154,10 +4160,10 @@
         },
         {
           "id": "401893949",
-          "start": "2027-04-08T04:00Z",
+          "start": "2027-04-08T20:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/8 - 4:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Citi Field",
           "broadcast": "MLB.TV",
@@ -4364,10 +4370,10 @@
         },
         {
           "id": "401894051",
-          "start": "2027-04-16T04:00Z",
+          "start": "2027-04-16T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/16 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -4394,10 +4400,10 @@
         },
         {
           "id": "401894066",
-          "start": "2027-04-17T04:00Z",
+          "start": "2027-04-17T20:05Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/17 - 4:05 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -4424,10 +4430,10 @@
         },
         {
           "id": "401894081",
-          "start": "2027-04-18T04:00Z",
+          "start": "2027-04-18T17:35Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/18 - 1:35 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -4454,10 +4460,10 @@
         },
         {
           "id": "401894094",
-          "start": "2027-04-19T04:00Z",
+          "start": "2027-04-19T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/19 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "loanDepot park",
           "broadcast": "MLB.TV",
@@ -4484,10 +4490,10 @@
         },
         {
           "id": "401894103",
-          "start": "2027-04-20T04:00Z",
+          "start": "2027-04-20T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/20 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "loanDepot park",
           "broadcast": "MLB.TV",
@@ -4514,10 +4520,10 @@
         },
         {
           "id": "401894118",
-          "start": "2027-04-21T04:00Z",
+          "start": "2027-04-21T16:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "4/21 - 12:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "loanDepot park",
           "broadcast": "MLB.TV",
@@ -4754,9 +4760,9 @@
         },
         {
           "id": "401894252",
-          "start": "2027-05-01T23:10Z",
+          "start": "2027-05-01T23:15Z",
           "status": "scheduled",
-          "detail": "5/1 - 7:10 PM EDT",
+          "detail": "5/1 - 7:15 PM EDT",
           "timeValid": true,
           "phase": null,
           "venue": "American Family Field",
@@ -5564,10 +5570,10 @@
         },
         {
           "id": "401894656",
-          "start": "2027-05-31T04:00Z",
+          "start": "2027-06-01T00:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "5/31 - 8:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Chase Field",
           "broadcast": "MLB.TV",
@@ -5594,10 +5600,10 @@
         },
         {
           "id": "401894671",
-          "start": "2027-06-01T04:00Z",
+          "start": "2027-06-02T01:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/1 - 9:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Chase Field",
           "broadcast": "MLB.TV",
@@ -5624,10 +5630,10 @@
         },
         {
           "id": "401894686",
-          "start": "2027-06-02T04:00Z",
+          "start": "2027-06-02T19:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/2 - 3:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Chase Field",
           "broadcast": "MLB.TV",
@@ -5654,10 +5660,10 @@
         },
         {
           "id": "401894699",
-          "start": "2027-06-03T04:00Z",
+          "start": "2027-06-04T02:05Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/3 - 10:05 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Las Vegas Ballpark",
           "broadcast": "MLB.TV",
@@ -5684,10 +5690,10 @@
         },
         {
           "id": "401894705",
-          "start": "2027-06-04T04:00Z",
+          "start": "2027-06-05T02:05Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/4 - 10:05 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Las Vegas Ballpark",
           "broadcast": "MLB.TV",
@@ -5714,10 +5720,10 @@
         },
         {
           "id": "401894720",
-          "start": "2027-06-05T04:00Z",
+          "start": "2027-06-06T01:05Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/5 - 9:05 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Las Vegas Ballpark",
           "broadcast": "MLB.TV",
@@ -6044,10 +6050,10 @@
         },
         {
           "id": "401894908",
-          "start": "2027-06-19T04:00Z",
+          "start": "2027-06-19T18:15Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "6/19 - 2:15 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Busch Stadium",
           "broadcast": "MLB.TV",
@@ -6104,9 +6110,9 @@
         },
         {
           "id": "401894937",
-          "start": "2027-06-21T22:38Z",
+          "start": "2027-06-22T01:38Z",
           "status": "scheduled",
-          "detail": "6/21 - 6:38 PM EDT",
+          "detail": "6/21 - 9:38 PM EDT",
           "timeValid": true,
           "phase": null,
           "venue": "Angel Stadium",
@@ -6134,9 +6140,9 @@
         },
         {
           "id": "401894950",
-          "start": "2027-06-22T22:38Z",
+          "start": "2027-06-23T01:38Z",
           "status": "scheduled",
-          "detail": "6/22 - 6:38 PM EDT",
+          "detail": "6/22 - 9:38 PM EDT",
           "timeValid": true,
           "phase": null,
           "venue": "Angel Stadium",
@@ -6224,9 +6230,9 @@
         },
         {
           "id": "401894998",
-          "start": "2027-06-26T20:10Z",
+          "start": "2027-06-26T23:15Z",
           "status": "scheduled",
-          "detail": "6/26 - 4:10 PM EDT",
+          "detail": "6/26 - 7:15 PM EDT",
           "timeValid": true,
           "phase": null,
           "venue": "Great American Ball Park",
@@ -6494,10 +6500,10 @@
         },
         {
           "id": "401895132",
-          "start": "2027-07-06T04:00Z",
+          "start": "2027-07-07T00:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/6 - 8:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Daikin Park",
           "broadcast": "MLB.TV",
@@ -6524,10 +6530,10 @@
         },
         {
           "id": "401895147",
-          "start": "2027-07-07T04:00Z",
+          "start": "2027-07-08T00:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/7 - 8:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Daikin Park",
           "broadcast": "MLB.TV",
@@ -6554,10 +6560,10 @@
         },
         {
           "id": "401895162",
-          "start": "2027-07-08T04:00Z",
+          "start": "2027-07-09T00:10Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/8 - 8:10 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Daikin Park",
           "broadcast": "MLB.TV",
@@ -6704,9 +6710,9 @@
         },
         {
           "id": "401895237",
-          "start": "2027-07-17T23:10Z",
+          "start": "2027-07-17T23:15Z",
           "status": "scheduled",
-          "detail": "7/17 - 7:10 PM EDT",
+          "detail": "7/17 - 7:15 PM EDT",
           "timeValid": true,
           "phase": null,
           "venue": "Great American Ball Park",
@@ -6854,10 +6860,10 @@
         },
         {
           "id": "401895320",
-          "start": "2027-07-23T04:00Z",
+          "start": "2027-07-23T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/23 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Comerica Park",
           "broadcast": "MLB.TV",
@@ -6884,10 +6890,10 @@
         },
         {
           "id": "401895335",
-          "start": "2027-07-24T04:00Z",
+          "start": "2027-07-24T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/24 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Comerica Park",
           "broadcast": "MLB.TV",
@@ -6914,10 +6920,10 @@
         },
         {
           "id": "401895350",
-          "start": "2027-07-25T04:00Z",
+          "start": "2027-07-25T17:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "7/25 - 1:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "Comerica Park",
           "broadcast": "MLB.TV",
@@ -7334,10 +7340,10 @@
         },
         {
           "id": "401895552",
-          "start": "2027-08-09T04:00Z",
+          "start": "2027-08-09T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "8/9 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -7364,10 +7370,10 @@
         },
         {
           "id": "401895565",
-          "start": "2027-08-10T04:00Z",
+          "start": "2027-08-10T22:40Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "8/10 - 6:40 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -7394,10 +7400,10 @@
         },
         {
           "id": "401895580",
-          "start": "2027-08-11T04:00Z",
+          "start": "2027-08-11T16:35Z",
           "status": "scheduled",
-          "detail": "TBD",
-          "timeValid": false,
+          "detail": "8/11 - 12:35 PM EDT",
+          "timeValid": true,
           "phase": null,
           "venue": "PNC Park",
           "broadcast": "MLB.TV",
@@ -14891,6 +14897,33 @@
             ]
           },
           {
+            "id": "401936459",
+            "weightClass": "Heavyweight",
+            "status": "scheduled",
+            "detail": "1/30 - 7:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Tanner Boser",
+                "record": "23-11-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+                "country": "Canada"
+              },
+              {
+                "name": "José Montanha",
+                "record": "7-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              }
+            ]
+          },
+          {
             "id": "401936293",
             "weightClass": "Middleweight",
             "status": "scheduled",
@@ -14919,7 +14952,7 @@
           },
           {
             "id": "401936458",
-            "weightClass": null,
+            "weightClass": "Heavyweight",
             "status": "scheduled",
             "detail": "1/30 - 7:00 PM EST",
             "method": null,
@@ -14941,33 +14974,6 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "country": "USA"
-              }
-            ]
-          },
-          {
-            "id": "401936459",
-            "weightClass": null,
-            "status": "scheduled",
-            "detail": "1/30 - 7:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Tanner Boser",
-                "record": "23-11-1",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
-                "country": "Canada"
-              },
-              {
-                "name": "José Montanha",
-                "record": "7-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
               }
             ]
           },
