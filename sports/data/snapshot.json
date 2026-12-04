@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T13:19:22.908Z",
+  "updatedAt": "2026-12-04T19:42:05.778Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -35,7 +35,7 @@
           "pct": ".727",
           "streak": "W1",
           "diff": "+137",
-          "seed": "2",
+          "seed": "3",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
           "ours": false
         },
@@ -897,12 +897,12 @@
           "name": "Bulls",
           "fullName": "Chicago Bulls",
           "wins": 8,
-          "losses": 12,
+          "losses": 13,
           "ties": null,
-          "pct": ".400",
-          "streak": "W4",
-          "diff": "-104",
-          "seed": "9",
+          "pct": ".381",
+          "streak": "L1",
+          "diff": "-116",
+          "seed": "10",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
         },
@@ -910,12 +910,12 @@
           "abbr": "CLE",
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
-          "wins": 9,
+          "wins": 10,
           "losses": 12,
           "ties": null,
-          "pct": ".429",
-          "streak": "L4",
-          "diff": "-15",
+          "pct": ".455",
+          "streak": "W1",
+          "diff": "-3",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
@@ -930,7 +930,7 @@
           "pct": ".667",
           "streak": "W2",
           "diff": "+124",
-          "seed": "2",
+          "seed": "3",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
         }
@@ -951,16 +951,16 @@
           "reason": "Knee"
         },
         {
+          "name": "Quenton Jackson",
+          "position": "G",
+          "status": "Out",
+          "reason": "Foot"
+        },
+        {
           "name": "Tyrese Haliburton",
           "position": "G",
           "status": "Out",
           "reason": "Hamstring"
-        },
-        {
-          "name": "Quenton Jackson",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Foot"
         },
         {
           "name": "T.J. McConnell",
@@ -1035,7 +1035,7 @@
             "shortName": "Hawks",
             "score": "119",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
           },
           "away": {
             "id": "11",
@@ -1044,7 +1044,7 @@
             "shortName": "Pacers",
             "score": "127",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -1116,7 +1116,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -1718,7 +1718,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -1817,7 +1817,7 @@
             "shortName": "Hawks",
             "score": "119",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png"
           },
           "away": {
             "id": "11",
@@ -1826,7 +1826,7 @@
             "shortName": "Pacers",
             "score": "127",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -2168,7 +2168,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "DAZN IND",
+          "broadcast": null,
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -2288,7 +2288,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "State Farm Arena",
-          "broadcast": "DAZN IND",
+          "broadcast": null,
           "neutralSite": false,
           "home": {
             "id": "1",
@@ -2558,7 +2558,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -3038,7 +3038,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Kia Center",
-          "broadcast": null,
+          "broadcast": "DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "19",
@@ -3248,7 +3248,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -3458,7 +3458,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "DAZN IND",
+          "broadcast": null,
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -8675,7 +8675,7 @@
     "seasonState": "Fight week",
     "nextEvent": {
       "id": "600062700",
-      "name": "UFC Fight Night: Adesanya vs Magomedov",
+      "name": "UFC Fight Night: Adesanya vs Kopylov",
       "shortName": "UFC Fight Night",
       "start": "2026-12-05T15:00Z",
       "status": "scheduled",
@@ -8685,7 +8685,7 @@
       "broadcast": "Paramount+",
       "fights": [
         {
-          "id": "401933595",
+          "id": "401938020",
           "weightClass": "Middleweight",
           "status": "scheduled",
           "detail": "12/5 - 1:00 PM EST",
@@ -8703,8 +8703,8 @@
               "country": "Nigeria"
             },
             {
-              "name": "Shara Magomedov",
-              "record": "17-1-0",
+              "name": "Roman Kopylov",
+              "record": "16-5-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
               "country": "Russia"
@@ -13019,7 +13019,7 @@
       },
       {
         "id": "600062700",
-        "name": "UFC Fight Night: Adesanya vs Magomedov",
+        "name": "UFC Fight Night: Adesanya vs Kopylov",
         "shortName": "UFC Fight Night",
         "start": "2026-12-05T15:00Z",
         "status": "scheduled",
@@ -13029,7 +13029,7 @@
         "broadcast": "Paramount+",
         "fights": [
           {
-            "id": "401933595",
+            "id": "401938020",
             "weightClass": "Middleweight",
             "status": "scheduled",
             "detail": "12/5 - 1:00 PM EST",
@@ -13047,8 +13047,8 @@
                 "country": "Nigeria"
               },
               {
-                "name": "Shara Magomedov",
-                "record": "17-1-0",
+                "name": "Roman Kopylov",
+                "record": "16-5-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
                 "country": "Russia"
@@ -13501,33 +13501,6 @@
             ]
           },
           {
-            "id": "401936139",
-            "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/12 - 9:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Damian Pinas",
-                "record": "11-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aru.png",
-                "country": "Aruba"
-              },
-              {
-                "name": "Baisangur Susurkaev",
-                "record": "12-0-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              }
-            ]
-          },
-          {
             "id": "401936138",
             "weightClass": "Bantamweight",
             "status": "scheduled",
@@ -13551,6 +13524,60 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "country": "USA"
+              }
+            ]
+          },
+          {
+            "id": "401937587",
+            "weightClass": "Lightweight",
+            "status": "scheduled",
+            "detail": "12/12 - 6:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Chris Padilla",
+                "record": "18-6-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Chase Hooper",
+                "record": "17-5-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
+            "id": "401937588",
+            "weightClass": "Bantamweight",
+            "status": "scheduled",
+            "detail": "12/12 - 6:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Chris Gutierrez",
+                "record": "22-7-2",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Cody Haddon",
+                "record": "9-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+                "country": "Australia"
               }
             ]
           },
@@ -13585,7 +13612,7 @@
             "id": "401936998",
             "weightClass": "W Bantamweight",
             "status": "scheduled",
-            "detail": "12/12 - 5:00 PM EST",
+            "detail": "12/12 - 4:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13612,7 +13639,7 @@
             "id": "401936140",
             "weightClass": "Flyweight",
             "status": "scheduled",
-            "detail": "12/12 - 5:00 PM EST",
+            "detail": "12/12 - 4:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13632,60 +13659,6 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
                 "country": "Chile"
-              }
-            ]
-          },
-          {
-            "id": "401937587",
-            "weightClass": "Lightweight",
-            "status": "scheduled",
-            "detail": "12/12 - 5:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Chris Padilla",
-                "record": "18-6-1",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              },
-              {
-                "name": "Chase Hooper",
-                "record": "17-5-1",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              }
-            ]
-          },
-          {
-            "id": "401937588",
-            "weightClass": "Bantamweight",
-            "status": "scheduled",
-            "detail": "12/12 - 5:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Chris Gutierrez",
-                "record": "22-7-2",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              },
-              {
-                "name": "Cody Haddon",
-                "record": "9-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-                "country": "Australia"
               }
             ]
           }
