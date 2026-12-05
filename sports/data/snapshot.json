@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T19:42:05.778Z",
+  "updatedAt": "2026-12-05T19:13:45.546Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -945,12 +945,6 @@
           "reason": "Knee"
         },
         {
-          "name": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -995,7 +989,7 @@
         "timeValid": true,
         "phase": null,
         "venue": "Gainbridge Fieldhouse",
-        "broadcast": "Peacock",
+        "broadcast": "NBCSN",
         "neutralSite": false,
         "home": {
           "id": "11",
@@ -1838,7 +1832,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "Peacock",
+          "broadcast": "NBCSN",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -8678,8 +8672,8 @@
       "name": "UFC Fight Night: Adesanya vs Kopylov",
       "shortName": "UFC Fight Night",
       "start": "2026-12-05T15:00Z",
-      "status": "scheduled",
-      "detail": "Scheduled",
+      "status": "in",
+      "detail": "In Progress",
       "timeValid": true,
       "venue": "ANB Arena, Riyadh",
       "broadcast": "Paramount+",
@@ -8768,8 +8762,8 @@
         {
           "id": "401933598",
           "weightClass": "Welterweight",
-          "status": "scheduled",
-          "detail": "12/5 - 1:00 PM EST",
+          "status": "in",
+          "detail": "Pre-fight",
           "method": null,
           "finish": null,
           "note": null,
@@ -8795,10 +8789,10 @@
         {
           "id": "401933599",
           "weightClass": "Lightweight",
-          "status": "scheduled",
-          "detail": "12/5 - 1:00 PM EST",
-          "method": null,
-          "finish": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "KO/TKO",
+          "finish": "R2 0:44",
           "note": null,
           "mainEvent": false,
           "card": "main",
@@ -8806,13 +8800,13 @@
             {
               "name": "Mairon Santos",
               "record": "18-1-0",
-              "winner": false,
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
             },
             {
               "name": "Akbar Abdullaev",
-              "record": "14-0-0",
+              "record": "14-1-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/kgz.png",
               "country": "Kyrgyzstan"
@@ -8822,9 +8816,9 @@
         {
           "id": "401933600",
           "weightClass": "Light Heavyweight",
-          "status": "scheduled",
-          "detail": "12/5 - 1:00 PM EST",
-          "method": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Decision",
           "finish": null,
           "note": null,
           "mainEvent": false,
@@ -8832,15 +8826,15 @@
           "fighters": [
             {
               "name": "Ion Cutelaba",
-              "record": "20-12-1",
+              "record": "20-13-1",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
               "country": "Moldova"
             },
             {
               "name": "Magomed Tuchalov",
-              "record": "7-0-0",
-              "winner": false,
+              "record": "8-0-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
               "country": "Russia"
             }
@@ -8849,24 +8843,24 @@
         {
           "id": "401933602",
           "weightClass": "Light Heavyweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "KO/TKO",
+          "finish": "R2 4:03",
           "note": null,
           "mainEvent": false,
           "card": "prelim",
           "fighters": [
             {
               "name": "Uran Satybaldiev",
-              "record": "9-1-0",
-              "winner": false,
+              "record": "10-1-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/kgz.png",
               "country": "Kyrgyzstan"
             },
             {
               "name": "Ivan Gnizditskiy",
-              "record": "7-0-0",
+              "record": "7-1-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
               "country": "Russia"
@@ -8876,9 +8870,9 @@
         {
           "id": "401933606",
           "weightClass": "Bantamweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Decision",
           "finish": null,
           "note": null,
           "mainEvent": false,
@@ -8886,14 +8880,14 @@
           "fighters": [
             {
               "name": "Abdul Hussein",
-              "record": "16-2-0",
-              "winner": false,
+              "record": "17-2-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
               "country": "Finland"
             },
             {
               "name": "Hecher Sosa",
-              "record": "15-1-0",
+              "record": "15-2-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
               "country": "Spain"
@@ -8903,25 +8897,25 @@
         {
           "id": "401936473",
           "weightClass": "Lightweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "KO/TKO",
+          "finish": "R2 4:01",
           "note": null,
           "mainEvent": false,
           "card": "prelim",
           "fighters": [
             {
               "name": "Mateusz Rębecki",
-              "record": "21-5-0",
+              "record": "21-6-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
               "country": "Poland"
             },
             {
               "name": "Elves Brener",
-              "record": "17-6-0",
-              "winner": false,
+              "record": "18-6-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
             }
@@ -8930,9 +8924,9 @@
         {
           "id": "401933605",
           "weightClass": "Middleweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Decision",
           "finish": null,
           "note": null,
           "mainEvent": false,
@@ -8940,14 +8934,14 @@
           "fighters": [
             {
               "name": "Matthieu Letho Duclos",
-              "record": "11-3-0",
-              "winner": false,
+              "record": "12-3-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
               "country": "France"
             },
             {
               "name": "Modestino Rodrigues",
-              "record": "8-1-0",
+              "record": "8-2-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
@@ -8957,25 +8951,25 @@
         {
           "id": "401933601",
           "weightClass": "Flyweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
-          "finish": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Submission",
+          "finish": "R1 3:23",
           "note": null,
           "mainEvent": false,
           "card": "prelim",
           "fighters": [
             {
               "name": "Bruno Silva",
-              "record": "15-9-2",
+              "record": "15-10-2",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
             },
             {
               "name": "Jafel Filho",
-              "record": "17-5-0",
-              "winner": false,
+              "record": "18-5-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
             }
@@ -8984,8 +8978,8 @@
         {
           "id": "401933604",
           "weightClass": "Bantamweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
+          "status": "final",
+          "detail": "Final",
           "method": null,
           "finish": null,
           "note": null,
@@ -8994,15 +8988,15 @@
           "fighters": [
             {
               "name": "Mehemmedeli Osmanli",
-              "record": "13-2-0",
+              "record": "13-3-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
               "country": "Azerbaijan"
             },
             {
               "name": "Pavel Andrusca",
-              "record": "9-0-0",
-              "winner": false,
+              "record": "10-0-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
               "country": "Moldova"
             }
@@ -9011,9 +9005,9 @@
         {
           "id": "401933603",
           "weightClass": "Middleweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Decision",
           "finish": null,
           "note": null,
           "mainEvent": false,
@@ -9021,14 +9015,14 @@
           "fighters": [
             {
               "name": "JunYong Park",
-              "record": "19-7-0",
-              "winner": false,
+              "record": "20-7-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
               "country": "South Korea"
             },
             {
               "name": "Marco Tulio",
-              "record": "14-3-0",
+              "record": "14-4-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
               "country": "Brazil"
@@ -9038,9 +9032,9 @@
         {
           "id": "401937586",
           "weightClass": "Middleweight",
-          "status": "scheduled",
-          "detail": "12/5 - 10:00 AM EST",
-          "method": null,
+          "status": "final",
+          "detail": "Final",
+          "method": "Decision",
           "finish": null,
           "note": null,
           "mainEvent": false,
@@ -9048,15 +9042,15 @@
           "fighters": [
             {
               "name": "Robert Bryczek",
-              "record": "18-8-0",
+              "record": "18-9-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
               "country": "Poland"
             },
             {
               "name": "Anvarbek Daniyalbekov",
-              "record": "8-0-0",
-              "winner": false,
+              "record": "15-1-0",
+              "winner": true,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
               "country": "Russia"
             }
@@ -13022,8 +13016,8 @@
         "name": "UFC Fight Night: Adesanya vs Kopylov",
         "shortName": "UFC Fight Night",
         "start": "2026-12-05T15:00Z",
-        "status": "scheduled",
-        "detail": "Scheduled",
+        "status": "in",
+        "detail": "In Progress",
         "timeValid": true,
         "venue": "ANB Arena, Riyadh",
         "broadcast": "Paramount+",
@@ -13112,8 +13106,8 @@
           {
             "id": "401933598",
             "weightClass": "Welterweight",
-            "status": "scheduled",
-            "detail": "12/5 - 1:00 PM EST",
+            "status": "in",
+            "detail": "Pre-fight",
             "method": null,
             "finish": null,
             "note": null,
@@ -13139,10 +13133,10 @@
           {
             "id": "401933599",
             "weightClass": "Lightweight",
-            "status": "scheduled",
-            "detail": "12/5 - 1:00 PM EST",
-            "method": null,
-            "finish": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "KO/TKO",
+            "finish": "R2 0:44",
             "note": null,
             "mainEvent": false,
             "card": "main",
@@ -13150,13 +13144,13 @@
               {
                 "name": "Mairon Santos",
                 "record": "18-1-0",
-                "winner": false,
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
               },
               {
                 "name": "Akbar Abdullaev",
-                "record": "14-0-0",
+                "record": "14-1-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/kgz.png",
                 "country": "Kyrgyzstan"
@@ -13166,9 +13160,9 @@
           {
             "id": "401933600",
             "weightClass": "Light Heavyweight",
-            "status": "scheduled",
-            "detail": "12/5 - 1:00 PM EST",
-            "method": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Decision",
             "finish": null,
             "note": null,
             "mainEvent": false,
@@ -13176,15 +13170,15 @@
             "fighters": [
               {
                 "name": "Ion Cutelaba",
-                "record": "20-12-1",
+                "record": "20-13-1",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
                 "country": "Moldova"
               },
               {
                 "name": "Magomed Tuchalov",
-                "record": "7-0-0",
-                "winner": false,
+                "record": "8-0-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
                 "country": "Russia"
               }
@@ -13193,24 +13187,24 @@
           {
             "id": "401933602",
             "weightClass": "Light Heavyweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "KO/TKO",
+            "finish": "R2 4:03",
             "note": null,
             "mainEvent": false,
             "card": "prelim",
             "fighters": [
               {
                 "name": "Uran Satybaldiev",
-                "record": "9-1-0",
-                "winner": false,
+                "record": "10-1-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/kgz.png",
                 "country": "Kyrgyzstan"
               },
               {
                 "name": "Ivan Gnizditskiy",
-                "record": "7-0-0",
+                "record": "7-1-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
                 "country": "Russia"
@@ -13220,9 +13214,9 @@
           {
             "id": "401933606",
             "weightClass": "Bantamweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Decision",
             "finish": null,
             "note": null,
             "mainEvent": false,
@@ -13230,14 +13224,14 @@
             "fighters": [
               {
                 "name": "Abdul Hussein",
-                "record": "16-2-0",
-                "winner": false,
+                "record": "17-2-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fin.png",
                 "country": "Finland"
               },
               {
                 "name": "Hecher Sosa",
-                "record": "15-1-0",
+                "record": "15-2-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/esp.png",
                 "country": "Spain"
@@ -13247,25 +13241,25 @@
           {
             "id": "401936473",
             "weightClass": "Lightweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "KO/TKO",
+            "finish": "R2 4:01",
             "note": null,
             "mainEvent": false,
             "card": "prelim",
             "fighters": [
               {
                 "name": "Mateusz Rębecki",
-                "record": "21-5-0",
+                "record": "21-6-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
                 "country": "Poland"
               },
               {
                 "name": "Elves Brener",
-                "record": "17-6-0",
-                "winner": false,
+                "record": "18-6-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
               }
@@ -13274,9 +13268,9 @@
           {
             "id": "401933605",
             "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Decision",
             "finish": null,
             "note": null,
             "mainEvent": false,
@@ -13284,14 +13278,14 @@
             "fighters": [
               {
                 "name": "Matthieu Letho Duclos",
-                "record": "11-3-0",
-                "winner": false,
+                "record": "12-3-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
                 "country": "France"
               },
               {
                 "name": "Modestino Rodrigues",
-                "record": "8-1-0",
+                "record": "8-2-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
@@ -13301,25 +13295,25 @@
           {
             "id": "401933601",
             "weightClass": "Flyweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
-            "finish": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Submission",
+            "finish": "R1 3:23",
             "note": null,
             "mainEvent": false,
             "card": "prelim",
             "fighters": [
               {
                 "name": "Bruno Silva",
-                "record": "15-9-2",
+                "record": "15-10-2",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
               },
               {
                 "name": "Jafel Filho",
-                "record": "17-5-0",
-                "winner": false,
+                "record": "18-5-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
               }
@@ -13328,8 +13322,8 @@
           {
             "id": "401933604",
             "weightClass": "Bantamweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
+            "status": "final",
+            "detail": "Final",
             "method": null,
             "finish": null,
             "note": null,
@@ -13338,15 +13332,15 @@
             "fighters": [
               {
                 "name": "Mehemmedeli Osmanli",
-                "record": "13-2-0",
+                "record": "13-3-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aze.png",
                 "country": "Azerbaijan"
               },
               {
                 "name": "Pavel Andrusca",
-                "record": "9-0-0",
-                "winner": false,
+                "record": "10-0-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/mda.png",
                 "country": "Moldova"
               }
@@ -13355,9 +13349,9 @@
           {
             "id": "401933603",
             "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Decision",
             "finish": null,
             "note": null,
             "mainEvent": false,
@@ -13365,14 +13359,14 @@
             "fighters": [
               {
                 "name": "JunYong Park",
-                "record": "19-7-0",
-                "winner": false,
+                "record": "20-7-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/sko.png",
                 "country": "South Korea"
               },
               {
                 "name": "Marco Tulio",
-                "record": "14-3-0",
+                "record": "14-4-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
                 "country": "Brazil"
@@ -13382,9 +13376,9 @@
           {
             "id": "401937586",
             "weightClass": "Middleweight",
-            "status": "scheduled",
-            "detail": "12/5 - 10:00 AM EST",
-            "method": null,
+            "status": "final",
+            "detail": "Final",
+            "method": "Decision",
             "finish": null,
             "note": null,
             "mainEvent": false,
@@ -13392,15 +13386,15 @@
             "fighters": [
               {
                 "name": "Robert Bryczek",
-                "record": "18-8-0",
+                "record": "18-9-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
                 "country": "Poland"
               },
               {
                 "name": "Anvarbek Daniyalbekov",
-                "record": "8-0-0",
-                "winner": false,
+                "record": "15-1-0",
+                "winner": true,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
                 "country": "Russia"
               }
@@ -13501,6 +13495,33 @@
             ]
           },
           {
+            "id": "401938150",
+            "weightClass": "Middleweight",
+            "status": "scheduled",
+            "detail": "12/12 - 9:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Chris Ewert",
+                "record": "7-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
+                "country": "Chile"
+              },
+              {
+                "name": "Damian Pinas",
+                "record": "11-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aru.png",
+                "country": "Aruba"
+              }
+            ]
+          },
+          {
             "id": "401936138",
             "weightClass": "Bantamweight",
             "status": "scheduled",
@@ -13536,7 +13557,7 @@
             "finish": null,
             "note": null,
             "mainEvent": false,
-            "card": "main",
+            "card": "prelim",
             "fighters": [
               {
                 "name": "Chris Padilla",
