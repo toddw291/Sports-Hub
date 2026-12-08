@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-08T00:28:55.580Z",
+  "updatedAt": "2026-12-08T22:21:05.236Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -86,36 +86,6 @@
       "seasonState": "Bye",
       "availability": [
         {
-          "name": "Charvarius Ward",
-          "position": "CB",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
-          "name": "Jalen Travis",
-          "position": "OT",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
-          "name": "Jerry Tillery",
-          "position": "DT",
-          "status": "Out",
-          "reason": "Calf"
-        },
-        {
-          "name": "Seth McGowan",
-          "position": "RB",
-          "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
-          "name": "Will Mallory",
-          "position": "TE",
-          "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
@@ -132,6 +102,36 @@
           "position": "DE",
           "status": "Questionable",
           "reason": "Calf"
+        },
+        {
+          "name": "Charvarius Ward",
+          "position": "CB",
+          "status": "Questionable",
+          "reason": "Knee"
+        },
+        {
+          "name": "Jalen Travis",
+          "position": "OT",
+          "status": "Questionable",
+          "reason": "Knee"
+        },
+        {
+          "name": "Jerry Tillery",
+          "position": "DT",
+          "status": "Questionable",
+          "reason": "Calf"
+        },
+        {
+          "name": "Seth McGowan",
+          "position": "RB",
+          "status": "Questionable",
+          "reason": "Hamstring"
+        },
+        {
+          "name": "Will Mallory",
+          "position": "TE",
+          "status": "Questionable",
+          "reason": "Hamstring"
         },
         {
           "name": "Daniel Jones",
@@ -855,12 +855,12 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "8-14",
-      "wins": 8,
+      "record": "9-14",
+      "wins": 9,
       "losses": 14,
       "ties": 0,
-      "streak": "W2",
-      "seed": "11",
+      "streak": "W3",
+      "seed": "10",
       "standingName": "Central",
       "conference": "Eastern Conference",
       "standings": [
@@ -879,32 +879,32 @@
           "ours": false
         },
         {
-          "abbr": "IND",
-          "name": "Pacers",
-          "fullName": "Indiana Pacers",
-          "wins": 8,
-          "losses": 14,
-          "ties": null,
-          "pct": ".364",
-          "streak": "W2",
-          "diff": "-60",
-          "seed": "11",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "ours": true
-        },
-        {
           "abbr": "CHI",
           "name": "Bulls",
           "fullName": "Chicago Bulls",
           "wins": 8,
-          "losses": 13,
+          "losses": 14,
           "ties": null,
-          "pct": ".381",
-          "streak": "L1",
-          "diff": "-116",
-          "seed": "10",
+          "pct": ".364",
+          "streak": "L2",
+          "diff": "-143",
+          "seed": "11",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
+        },
+        {
+          "abbr": "IND",
+          "name": "Pacers",
+          "fullName": "Indiana Pacers",
+          "wins": 9,
+          "losses": 14,
+          "ties": null,
+          "pct": ".391",
+          "streak": "W3",
+          "diff": "-32",
+          "seed": "10",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "ours": true
         },
         {
           "abbr": "CLE",
@@ -930,7 +930,7 @@
           "pct": ".636",
           "streak": "L1",
           "diff": "+110",
-          "seed": "5",
+          "seed": "4",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
         }
@@ -988,36 +988,66 @@
         }
       ],
       "nextGame": {
-        "id": "401937103",
-        "start": "2026-12-08T00:00Z",
-        "status": "in",
-        "detail": "2:37 - 1st",
+        "id": "401937109",
+        "start": "2026-12-11T00:00Z",
+        "status": "scheduled",
+        "detail": "12/10 - 7:00 PM EST",
         "timeValid": true,
-        "phase": "In progress",
-        "venue": "Gainbridge Fieldhouse",
-        "broadcast": "NBCSN, Peacock",
+        "phase": null,
+        "venue": "Capital One Arena",
+        "broadcast": "MNMT",
         "neutralSite": false,
         "home": {
+          "id": "27",
+          "abbr": "WSH",
+          "name": "Washington Wizards",
+          "shortName": "Wizards",
+          "score": null,
+          "winner": false,
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
+        },
+        "away": {
           "id": "11",
           "abbr": "IND",
           "name": "Indiana Pacers",
           "shortName": "Pacers",
-          "score": "25",
+          "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
-        "away": {
-          "id": "14",
-          "abbr": "MIA",
-          "name": "Miami Heat",
-          "shortName": "Heat",
-          "score": "26",
-          "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-        },
-        "ours": "home"
+        "ours": "away"
       },
       "recent": [
+        {
+          "id": "401937103",
+          "start": "2026-12-08T00:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Gainbridge Fieldhouse",
+          "broadcast": "NBCSN",
+          "neutralSite": false,
+          "home": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "138",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "away": {
+            "id": "14",
+            "abbr": "MIA",
+            "name": "Miami Heat",
+            "shortName": "Heat",
+            "score": "110",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+          },
+          "ours": "home"
+        },
         {
           "id": "401910085",
           "start": "2026-12-03T01:00Z",
@@ -1135,36 +1165,6 @@
             "score": "111",
             "winner": true,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
-          },
-          "ours": "home"
-        },
-        {
-          "id": "401910038",
-          "start": "2026-11-24T00:30Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Gainbridge Fieldhouse",
-          "broadcast": "KSBI",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "125",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "away": {
-            "id": "25",
-            "abbr": "OKC",
-            "name": "Oklahoma City Thunder",
-            "shortName": "Thunder",
-            "score": "120",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png"
           },
           "ours": "home"
         }
@@ -1833,30 +1833,30 @@
         {
           "id": "401937103",
           "start": "2026-12-08T00:00Z",
-          "status": "in",
-          "detail": "2:37 - 1st",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "In progress",
+          "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "NBCSN, Peacock",
+          "broadcast": "NBCSN",
           "neutralSite": false,
           "home": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": "25",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "score": "138",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "away": {
             "id": "14",
             "abbr": "MIA",
             "name": "Miami Heat",
             "shortName": "Heat",
-            "score": "26",
+            "score": "110",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
           },
           "ours": "home"
         },
@@ -8955,6 +8955,33 @@
           ]
         },
         {
+          "id": "401938970",
+          "weightClass": "Featherweight",
+          "status": "scheduled",
+          "detail": "12/12 - 5:00 PM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "John Yannis",
+              "record": "10-5-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+              "country": "USA"
+            },
+            {
+              "name": "Malcolm Wellmaker",
+              "record": "10-3-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+              "country": "USA"
+            }
+          ]
+        },
+        {
           "id": "401938971",
           "weightClass": "W Strawweight",
           "status": "scheduled",
@@ -13690,6 +13717,33 @@
             ]
           },
           {
+            "id": "401938970",
+            "weightClass": "Featherweight",
+            "status": "scheduled",
+            "detail": "12/12 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "John Yannis",
+                "record": "10-5-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Malcolm Wellmaker",
+                "record": "10-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
             "id": "401938971",
             "weightClass": "W Strawweight",
             "status": "scheduled",
@@ -14923,6 +14977,60 @@
               {
                 "name": "Jonathan Micallef",
                 "record": "10-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
+                "country": "Australia"
+              }
+            ]
+          },
+          {
+            "id": "401938992",
+            "weightClass": "W Bantamweight",
+            "status": "scheduled",
+            "detail": "2/6 - 2:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Josiane Nunes",
+                "record": "10-4-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              },
+              {
+                "name": "Nina Milošević",
+                "record": "10-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png",
+                "country": "Serbia"
+              }
+            ]
+          },
+          {
+            "id": "401938993",
+            "weightClass": "Light Heavyweight",
+            "status": "scheduled",
+            "detail": "2/6 - 2:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Modestas Bukauskas",
+                "record": "21-7-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ltu.png",
+                "country": "Lithuania"
+              },
+              {
+                "name": "Jimmy Crute",
+                "record": "14-4-2",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
                 "country": "Australia"
