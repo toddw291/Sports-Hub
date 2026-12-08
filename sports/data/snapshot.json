@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T19:15:09.351Z",
+  "updatedAt": "2026-12-08T00:28:55.580Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -26,15 +26,29 @@
       "conference": "American Football Conference",
       "standings": [
         {
+          "abbr": "TEN",
+          "name": "Titans",
+          "fullName": "Tennessee Titans",
+          "wins": 2,
+          "losses": 10,
+          "ties": 0,
+          "pct": ".167",
+          "streak": "W1",
+          "diff": "-103",
+          "seed": "14",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+          "ours": false
+        },
+        {
           "abbr": "JAX",
           "name": "Jaguars",
           "fullName": "Jacksonville Jaguars",
           "wins": 8,
-          "losses": 3,
+          "losses": 4,
           "ties": 0,
-          "pct": ".727",
-          "streak": "W1",
-          "diff": "+137",
+          "pct": ".667",
+          "streak": "L1",
+          "diff": "+119",
           "seed": "3",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
           "ours": false
@@ -44,11 +58,11 @@
           "name": "Texans",
           "fullName": "Houston Texans",
           "wins": 5,
-          "losses": 6,
+          "losses": 7,
           "ties": 0,
-          "pct": ".455",
-          "streak": "W2",
-          "diff": "+40",
+          "pct": ".417",
+          "streak": "L1",
+          "diff": "+37",
           "seed": "9",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "ours": false
@@ -66,20 +80,6 @@
           "seed": "13",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
           "ours": true
-        },
-        {
-          "abbr": "TEN",
-          "name": "Titans",
-          "fullName": "Tennessee Titans",
-          "wins": 1,
-          "losses": 10,
-          "ties": 0,
-          "pct": ".091",
-          "streak": "L5",
-          "diff": "-110",
-          "seed": "16",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "ours": false
         }
       ],
       "byeWeek": 13,
@@ -869,11 +869,11 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 18,
+          "losses": 19,
           "ties": null,
-          "pct": ".217",
-          "streak": "W3",
-          "diff": "-201",
+          "pct": ".208",
+          "streak": "L1",
+          "diff": "-228",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -911,11 +911,11 @@
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
           "wins": 10,
-          "losses": 12,
+          "losses": 13,
           "ties": null,
-          "pct": ".455",
-          "streak": "W1",
-          "diff": "-3",
+          "pct": ".435",
+          "streak": "L1",
+          "diff": "-16",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
@@ -945,22 +945,16 @@
           "reason": "Knee"
         },
         {
+          "name": "Johnny Furphy",
+          "position": "G",
+          "status": "Out",
+          "reason": "Knee"
+        },
+        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
           "reason": "Foot"
-        },
-        {
-          "name": "Tyrese Haliburton",
-          "position": "G",
-          "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Hamstring"
         },
         {
           "name": "Andrew Nembhard",
@@ -979,35 +973,47 @@
           "position": "F",
           "status": "Active",
           "reason": null
+        },
+        {
+          "name": "T.J. McConnell",
+          "position": "G",
+          "status": "Active",
+          "reason": null
+        },
+        {
+          "name": "Tyrese Haliburton",
+          "position": "G",
+          "status": "Active",
+          "reason": null
         }
       ],
       "nextGame": {
         "id": "401937103",
         "start": "2026-12-08T00:00Z",
-        "status": "scheduled",
-        "detail": "12/7 - 7:00 PM EST",
+        "status": "in",
+        "detail": "2:37 - 1st",
         "timeValid": true,
-        "phase": null,
+        "phase": "In progress",
         "venue": "Gainbridge Fieldhouse",
-        "broadcast": "NBCSN",
+        "broadcast": "NBCSN, Peacock",
         "neutralSite": false,
         "home": {
           "id": "11",
           "abbr": "IND",
           "name": "Indiana Pacers",
           "shortName": "Pacers",
-          "score": null,
+          "score": "25",
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
         },
         "away": {
           "id": "14",
           "abbr": "MIA",
           "name": "Miami Heat",
           "shortName": "Heat",
-          "score": null,
+          "score": "26",
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
         },
         "ours": "home"
       },
@@ -1827,30 +1833,30 @@
         {
           "id": "401937103",
           "start": "2026-12-08T00:00Z",
-          "status": "scheduled",
-          "detail": "12/7 - 7:00 PM EST",
+          "status": "in",
+          "detail": "2:37 - 1st",
           "timeValid": true,
-          "phase": null,
+          "phase": "In progress",
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "NBCSN",
+          "broadcast": "NBCSN, Peacock",
           "neutralSite": false,
           "home": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
+            "score": "25",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
           "away": {
             "id": "14",
             "abbr": "MIA",
             "name": "Miami Heat",
             "shortName": "Heat",
-            "score": null,
+            "score": "26",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
           },
           "ours": "home"
         },
@@ -8760,6 +8766,33 @@
           ]
         },
         {
+          "id": "401938585",
+          "weightClass": "Catch Weight",
+          "status": "scheduled",
+          "detail": "12/12 - 9:00 PM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "main",
+          "fighters": [
+            {
+              "name": "King Green",
+              "record": "36-18-1",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+              "country": "USA"
+            },
+            {
+              "name": "Jared Gordon",
+              "record": "21-10-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+              "country": "USA"
+            }
+          ]
+        },
+        {
           "id": "401938150",
           "weightClass": "Light Heavyweight",
           "status": "scheduled",
@@ -8772,7 +8805,7 @@
           "fighters": [
             {
               "name": "Chris Ewert",
-              "record": "7-1-0",
+              "record": "9-2-0",
               "winner": false,
               "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
               "country": "Chile"
@@ -8790,12 +8823,12 @@
           "id": "401936138",
           "weightClass": "Bantamweight",
           "status": "scheduled",
-          "detail": "12/12 - 6:00 PM EST",
+          "detail": "12/12 - 7:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
           "mainEvent": false,
-          "card": "main",
+          "card": "prelim",
           "fighters": [
             {
               "name": "Kyler Phillips",
@@ -8817,7 +8850,7 @@
           "id": "401937587",
           "weightClass": "Lightweight",
           "status": "scheduled",
-          "detail": "12/12 - 6:00 PM EST",
+          "detail": "12/12 - 7:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
@@ -8844,7 +8877,7 @@
           "id": "401937588",
           "weightClass": "Bantamweight",
           "status": "scheduled",
-          "detail": "12/12 - 6:00 PM EST",
+          "detail": "12/12 - 7:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
@@ -8871,7 +8904,7 @@
           "id": "401930356",
           "weightClass": "Light Heavyweight",
           "status": "scheduled",
-          "detail": "12/12 - 6:00 PM EST",
+          "detail": "12/12 - 7:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
@@ -8898,7 +8931,7 @@
           "id": "401936998",
           "weightClass": "W Bantamweight",
           "status": "scheduled",
-          "detail": "12/12 - 4:00 PM EST",
+          "detail": "12/12 - 5:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
@@ -8922,10 +8955,37 @@
           ]
         },
         {
+          "id": "401938971",
+          "weightClass": "W Strawweight",
+          "status": "scheduled",
+          "detail": "12/12 - 5:00 PM EST",
+          "method": null,
+          "finish": null,
+          "note": null,
+          "mainEvent": false,
+          "card": "prelim",
+          "fighters": [
+            {
+              "name": "Angela Hill",
+              "record": "19-16-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+              "country": "USA"
+            },
+            {
+              "name": "Shanelle Dyer",
+              "record": "8-1-0",
+              "winner": false,
+              "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+              "country": "England"
+            }
+          ]
+        },
+        {
           "id": "401936140",
           "weightClass": "Flyweight",
           "status": "scheduled",
-          "detail": "12/12 - 4:00 PM EST",
+          "detail": "12/12 - 5:00 PM EST",
           "method": null,
           "finish": null,
           "note": null,
@@ -13441,6 +13501,33 @@
             ]
           },
           {
+            "id": "401938585",
+            "weightClass": "Catch Weight",
+            "status": "scheduled",
+            "detail": "12/12 - 9:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "King Green",
+                "record": "36-18-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Jared Gordon",
+                "record": "21-10-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
             "id": "401938150",
             "weightClass": "Light Heavyweight",
             "status": "scheduled",
@@ -13453,7 +13540,7 @@
             "fighters": [
               {
                 "name": "Chris Ewert",
-                "record": "7-1-0",
+                "record": "9-2-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/chi.png",
                 "country": "Chile"
@@ -13471,12 +13558,12 @@
             "id": "401936138",
             "weightClass": "Bantamweight",
             "status": "scheduled",
-            "detail": "12/12 - 6:00 PM EST",
+            "detail": "12/12 - 7:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
             "mainEvent": false,
-            "card": "main",
+            "card": "prelim",
             "fighters": [
               {
                 "name": "Kyler Phillips",
@@ -13498,7 +13585,7 @@
             "id": "401937587",
             "weightClass": "Lightweight",
             "status": "scheduled",
-            "detail": "12/12 - 6:00 PM EST",
+            "detail": "12/12 - 7:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13525,7 +13612,7 @@
             "id": "401937588",
             "weightClass": "Bantamweight",
             "status": "scheduled",
-            "detail": "12/12 - 6:00 PM EST",
+            "detail": "12/12 - 7:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13552,7 +13639,7 @@
             "id": "401930356",
             "weightClass": "Light Heavyweight",
             "status": "scheduled",
-            "detail": "12/12 - 6:00 PM EST",
+            "detail": "12/12 - 7:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13579,7 +13666,7 @@
             "id": "401936998",
             "weightClass": "W Bantamweight",
             "status": "scheduled",
-            "detail": "12/12 - 4:00 PM EST",
+            "detail": "12/12 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13603,10 +13690,37 @@
             ]
           },
           {
+            "id": "401938971",
+            "weightClass": "W Strawweight",
+            "status": "scheduled",
+            "detail": "12/12 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Angela Hill",
+                "record": "19-16-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Shanelle Dyer",
+                "record": "8-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
+                "country": "England"
+              }
+            ]
+          },
+          {
             "id": "401936140",
             "weightClass": "Flyweight",
             "status": "scheduled",
-            "detail": "12/12 - 4:00 PM EST",
+            "detail": "12/12 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
