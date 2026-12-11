@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T01:28:13.518Z",
+  "updatedAt": "2026-12-11T04:22:12.779Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -98,10 +98,22 @@
           "reason": "Wrist"
         },
         {
+          "name": "Micheal Clemons",
+          "position": "DE",
+          "status": "IR",
+          "reason": "Toe"
+        },
+        {
           "name": "Arden Key",
           "position": "DE",
           "status": "Questionable",
           "reason": "Ankle"
+        },
+        {
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "status": "Questionable",
+          "reason": "Knee"
         },
         {
           "name": "Seth McGowan",
@@ -837,12 +849,12 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "9-14",
+      "record": "9-15",
       "wins": 9,
-      "losses": 14,
+      "losses": 15,
       "ties": 0,
-      "streak": "W3",
-      "seed": "10",
+      "streak": "L1",
+      "seed": "12",
       "standingName": "Central",
       "conference": "Eastern Conference",
       "standings": [
@@ -851,27 +863,13 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 19,
+          "losses": 20,
           "ties": null,
-          "pct": ".208",
-          "streak": "L1",
-          "diff": "-228",
+          "pct": ".200",
+          "streak": "L2",
+          "diff": "-239",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-          "ours": false
-        },
-        {
-          "abbr": "CHI",
-          "name": "Bulls",
-          "fullName": "Chicago Bulls",
-          "wins": 8,
-          "losses": 14,
-          "ties": null,
-          "pct": ".364",
-          "streak": "L2",
-          "diff": "-143",
-          "seed": "11",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
         },
         {
@@ -879,26 +877,40 @@
           "name": "Pacers",
           "fullName": "Indiana Pacers",
           "wins": 9,
+          "losses": 15,
+          "ties": null,
+          "pct": ".375",
+          "streak": "L1",
+          "diff": "-33",
+          "seed": "12",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "ours": true
+        },
+        {
+          "abbr": "CHI",
+          "name": "Bulls",
+          "fullName": "Chicago Bulls",
+          "wins": 9,
           "losses": 14,
           "ties": null,
           "pct": ".391",
-          "streak": "W3",
-          "diff": "-32",
+          "streak": "W1",
+          "diff": "-138",
           "seed": "10",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "ours": true
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
+          "ours": false
         },
         {
           "abbr": "CLE",
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
           "wins": 10,
-          "losses": 13,
+          "losses": 14,
           "ties": null,
-          "pct": ".435",
-          "streak": "L1",
-          "diff": "-16",
-          "seed": "8",
+          "pct": ".417",
+          "streak": "L2",
+          "diff": "-66",
+          "seed": "9",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
         },
@@ -906,12 +918,12 @@
           "abbr": "DET",
           "name": "Pistons",
           "fullName": "Detroit Pistons",
-          "wins": 14,
+          "wins": 15,
           "losses": 8,
           "ties": null,
-          "pct": ".636",
-          "streak": "L1",
-          "diff": "+110",
+          "pct": ".652",
+          "streak": "W1",
+          "diff": "+127",
           "seed": "4",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
@@ -922,12 +934,6 @@
       "availability": [
         {
           "name": "Ben Sheppard",
-          "position": "G",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
-          "name": "Johnny Furphy",
           "position": "G",
           "status": "Out",
           "reason": "Knee"
@@ -972,10 +978,10 @@
       "nextGame": {
         "id": "401937109",
         "start": "2026-12-11T00:00Z",
-        "status": "scheduled",
-        "detail": "12/10 - 7:00 PM EST",
+        "status": "final",
+        "detail": "Final",
         "timeValid": true,
-        "phase": null,
+        "phase": "Final",
         "venue": "Capital One Arena",
         "broadcast": "MNMT",
         "neutralSite": false,
@@ -984,8 +990,8 @@
           "abbr": "WSH",
           "name": "Washington Wizards",
           "shortName": "Wizards",
-          "score": null,
-          "winner": false,
+          "score": "106",
+          "winner": true,
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
         },
         "away": {
@@ -993,13 +999,43 @@
           "abbr": "IND",
           "name": "Indiana Pacers",
           "shortName": "Pacers",
-          "score": null,
+          "score": "105",
           "winner": false,
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
         },
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401937109",
+          "start": "2026-12-11T00:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": "Final",
+          "venue": "Capital One Arena",
+          "broadcast": "MNMT",
+          "neutralSite": false,
+          "home": {
+            "id": "27",
+            "abbr": "WSH",
+            "name": "Washington Wizards",
+            "shortName": "Wizards",
+            "score": "106",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "105",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401937103",
           "start": "2026-12-08T00:00Z",
@@ -1119,36 +1155,6 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
-        },
-        {
-          "id": "401909328",
-          "start": "2026-11-28T00:30Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Gainbridge Fieldhouse",
-          "broadcast": "DAZN IND",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "87",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "away": {
-            "id": "20",
-            "abbr": "PHI",
-            "name": "Philadelphia 76ers",
-            "shortName": "76ers",
-            "score": "111",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png"
-          },
-          "ours": "home"
         }
       ],
       "schedule": [
@@ -1845,10 +1851,10 @@
         {
           "id": "401937109",
           "start": "2026-12-11T00:00Z",
-          "status": "scheduled",
-          "detail": "12/10 - 7:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": null,
+          "phase": "Final",
           "venue": "Capital One Arena",
           "broadcast": "MNMT",
           "neutralSite": false,
@@ -1857,8 +1863,8 @@
             "abbr": "WSH",
             "name": "Washington Wizards",
             "shortName": "Wizards",
-            "score": null,
-            "winner": false,
+            "score": "106",
+            "winner": true,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
           },
           "away": {
@@ -1866,7 +1872,7 @@
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
+            "score": "105",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
@@ -14723,6 +14729,141 @@
             ]
           },
           {
+            "id": "401940407",
+            "weightClass": "Bantamweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Cody Garbrandt",
+                "record": "15-8-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Carlos Vera",
+                "record": "12-4-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ecu.png",
+                "country": "Ecuador"
+              }
+            ]
+          },
+          {
+            "id": "401940408",
+            "weightClass": "Heavyweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Thomas Petersen",
+                "record": "12-5-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Jovan Leka",
+                "record": "14-2-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png",
+                "country": "Serbia"
+              }
+            ]
+          },
+          {
+            "id": "401940409",
+            "weightClass": "Featherweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Manolo Zecchini",
+                "record": "11-5-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ita.png",
+                "country": "Italy"
+              },
+              {
+                "name": "Taner Trembley",
+                "record": "7-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
+            "id": "401940410",
+            "weightClass": "Flyweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "main",
+            "fighters": [
+              {
+                "name": "Alex Perez",
+                "record": "26-11-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Mitch Raposo",
+                "record": "12-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
+            "id": "401940411",
+            "weightClass": "Featherweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Ollie Schmid",
+                "record": "5-3-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/hun.png",
+                "country": "Hungary"
+              },
+              {
+                "name": "Sean King III",
+                "record": "7-0-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
             "id": "401934440",
             "weightClass": "Middleweight",
             "status": "scheduled",
@@ -14731,7 +14872,7 @@
             "finish": null,
             "note": null,
             "mainEvent": false,
-            "card": "main",
+            "card": "prelim",
             "fighters": [
               {
                 "name": "Ryan Loder",
