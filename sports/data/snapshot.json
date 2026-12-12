@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T04:22:12.779Z",
+  "updatedAt": "2026-12-12T04:08:51.677Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -86,6 +86,18 @@
       "seasonState": "Regular season",
       "availability": [
         {
+          "name": "Arden Key",
+          "position": "DE",
+          "status": "Out",
+          "reason": "Ankle"
+        },
+        {
+          "name": "Will Mallory",
+          "position": "TE",
+          "status": "Out",
+          "reason": "Hamstring"
+        },
+        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
@@ -104,12 +116,6 @@
           "reason": "Toe"
         },
         {
-          "name": "Arden Key",
-          "position": "DE",
-          "status": "Questionable",
-          "reason": "Ankle"
-        },
-        {
           "name": "Drew Ogletree",
           "position": "TE",
           "status": "Questionable",
@@ -118,12 +124,6 @@
         {
           "name": "Seth McGowan",
           "position": "RB",
-          "status": "Questionable",
-          "reason": "Hamstring"
-        },
-        {
-          "name": "Will Mallory",
-          "position": "TE",
           "status": "Questionable",
           "reason": "Hamstring"
         },
@@ -976,34 +976,34 @@
         }
       ],
       "nextGame": {
-        "id": "401937109",
-        "start": "2026-12-11T00:00Z",
-        "status": "final",
-        "detail": "Final",
+        "id": "401910100",
+        "start": "2026-12-13T22:00Z",
+        "status": "scheduled",
+        "detail": "12/13 - 5:00 PM EST",
         "timeValid": true,
-        "phase": "Final",
-        "venue": "Capital One Arena",
-        "broadcast": "MNMT",
+        "phase": null,
+        "venue": "Gainbridge Fieldhouse",
+        "broadcast": "DAZN IND",
         "neutralSite": false,
         "home": {
-          "id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards",
-          "shortName": "Wizards",
-          "score": "106",
-          "winner": true,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
-        },
-        "away": {
           "id": "11",
           "abbr": "IND",
           "name": "Indiana Pacers",
           "shortName": "Pacers",
-          "score": "105",
+          "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
-        "ours": "away"
+        "away": {
+          "id": "8",
+          "abbr": "DET",
+          "name": "Detroit Pistons",
+          "shortName": "Pistons",
+          "score": null,
+          "winner": false,
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
+        },
+        "ours": "home"
       },
       "recent": [
         {
@@ -1012,7 +1012,7 @@
           "status": "final",
           "detail": "Final",
           "timeValid": true,
-          "phase": "Final",
+          "phase": null,
           "venue": "Capital One Arena",
           "broadcast": "MNMT",
           "neutralSite": false,
@@ -1023,7 +1023,7 @@
             "shortName": "Wizards",
             "score": "106",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
           },
           "away": {
             "id": "11",
@@ -1032,7 +1032,7 @@
             "shortName": "Pacers",
             "score": "105",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -1854,7 +1854,7 @@
           "status": "final",
           "detail": "Final",
           "timeValid": true,
-          "phase": "Final",
+          "phase": null,
           "venue": "Capital One Arena",
           "broadcast": "MNMT",
           "neutralSite": false,
@@ -1865,7 +1865,7 @@
             "shortName": "Wizards",
             "score": "106",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
           },
           "away": {
             "id": "11",
@@ -1874,7 +1874,7 @@
             "shortName": "Pacers",
             "score": "105",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -8890,7 +8890,7 @@
         },
         {
           "id": "401930356",
-          "weightClass": "Light Heavyweight",
+          "weightClass": "Catch Weight",
           "status": "scheduled",
           "detail": "12/12 - 7:00 PM EST",
           "method": null,
@@ -13315,7 +13315,7 @@
           },
           {
             "id": "401930356",
-            "weightClass": "Light Heavyweight",
+            "weightClass": "Catch Weight",
             "status": "scheduled",
             "detail": "12/12 - 7:00 PM EST",
             "method": null,
