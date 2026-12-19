@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:45:04.466Z",
+  "updatedAt": "2026-12-19T15:52:27.685Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -86,6 +86,24 @@
       "seasonState": "Regular season",
       "availability": [
         {
+          "name": "Arden Key",
+          "position": "DE",
+          "status": "Out",
+          "reason": "Ankle"
+        },
+        {
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "status": "Out",
+          "reason": "Knee"
+        },
+        {
+          "name": "Will Mallory",
+          "position": "TE",
+          "status": "Out",
+          "reason": "Hamstring"
+        },
+        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
@@ -104,22 +122,16 @@
           "reason": "Neck"
         },
         {
-          "name": "Arden Key",
-          "position": "DE",
+          "name": "Johnathan Edwards",
+          "position": "CB",
           "status": "Questionable",
-          "reason": "Ankle"
+          "reason": "Illness"
         },
         {
-          "name": "Drew Ogletree",
-          "position": "TE",
+          "name": "Justin Walley",
+          "position": "CB",
           "status": "Questionable",
-          "reason": "Knee"
-        },
-        {
-          "name": "Will Mallory",
-          "position": "TE",
-          "status": "Questionable",
-          "reason": "Hamstring"
+          "reason": "Hip"
         },
         {
           "name": "Daniel Jones",
@@ -857,11 +869,11 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 23,
+          "losses": 24,
           "ties": null,
-          "pct": ".179",
-          "streak": "L5",
-          "diff": "-298",
+          "pct": ".172",
+          "streak": "L6",
+          "diff": "-304",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -871,12 +883,12 @@
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
           "wins": 11,
-          "losses": 16,
+          "losses": 17,
           "ties": null,
-          "pct": ".407",
-          "streak": "W1",
-          "diff": "-62",
-          "seed": "9",
+          "pct": ".393",
+          "streak": "L1",
+          "diff": "-71",
+          "seed": "11",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
         },
@@ -898,12 +910,12 @@
           "abbr": "CHI",
           "name": "Bulls",
           "fullName": "Chicago Bulls",
-          "wins": 11,
+          "wins": 12,
           "losses": 15,
           "ties": null,
-          "pct": ".423",
-          "streak": "W1",
-          "diff": "-100",
+          "pct": ".444",
+          "streak": "W2",
+          "diff": "-96",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
@@ -912,12 +924,12 @@
           "abbr": "DET",
           "name": "Pistons",
           "fullName": "Detroit Pistons",
-          "wins": 15,
+          "wins": 16,
           "losses": 11,
           "ties": null,
-          "pct": ".577",
-          "streak": "L3",
-          "diff": "+99",
+          "pct": ".593",
+          "streak": "W1",
+          "diff": "+108",
           "seed": "5",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
@@ -947,8 +959,8 @@
         {
           "name": "Tyrese Haliburton",
           "position": "G",
-          "status": "Day-to-day",
-          "reason": "Leg"
+          "status": "Out",
+          "reason": "Hamstring"
         },
         {
           "name": "Andrew Nembhard",
@@ -983,7 +995,7 @@
         "timeValid": true,
         "phase": null,
         "venue": "Intuit Dome",
-        "broadcast": "ClipperVision",
+        "broadcast": "NBA League Pass",
         "neutralSite": false,
         "home": {
           "id": "12",
@@ -1976,7 +1988,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Intuit Dome",
-          "broadcast": "ClipperVision",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "12",
@@ -2036,7 +2048,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Mortgage Matchup Center",
-          "broadcast": "Suns Live",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "21",
@@ -2066,7 +2078,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Delta Center",
-          "broadcast": "KJZZ-TV",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "26",
@@ -2096,7 +2108,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Ball Arena",
-          "broadcast": "DAZN IND",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "7",
@@ -2126,7 +2138,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "ClipperVision",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -2156,7 +2168,7 @@
           "timeValid": true,
           "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": null,
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "11",
