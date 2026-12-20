@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:52:27.685Z",
+  "updatedAt": "2026-12-20T16:06:22.815Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -98,22 +98,10 @@
           "reason": "Knee"
         },
         {
-          "name": "Will Mallory",
-          "position": "TE",
-          "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
           "reason": "Heel"
-        },
-        {
-          "name": "Micheal Clemons",
-          "position": "DE",
-          "status": "IR",
-          "reason": "Toe"
         },
         {
           "name": "Sauce Gardner",
@@ -122,16 +110,16 @@
           "reason": "Neck"
         },
         {
+          "name": "Will Mallory",
+          "position": "TE",
+          "status": "IR",
+          "reason": "Hamstring"
+        },
+        {
           "name": "Johnathan Edwards",
           "position": "CB",
           "status": "Questionable",
           "reason": "Illness"
-        },
-        {
-          "name": "Justin Walley",
-          "position": "CB",
-          "status": "Questionable",
-          "reason": "Hip"
         },
         {
           "name": "Daniel Jones",
@@ -158,7 +146,7 @@
         "status": "scheduled",
         "detail": "12/20 - 1:00 PM EST",
         "timeValid": true,
-        "phase": null,
+        "phase": "Pregame",
         "venue": "Nissan Stadium",
         "broadcast": "CBS",
         "neutralSite": false,
@@ -731,7 +719,7 @@
           "status": "scheduled",
           "detail": "12/20 - 1:00 PM EST",
           "timeValid": true,
-          "phase": null,
+          "phase": "Pregame",
           "venue": "Nissan Stadium",
           "broadcast": "CBS",
           "neutralSite": false,
@@ -911,11 +899,11 @@
           "name": "Bulls",
           "fullName": "Chicago Bulls",
           "wins": 12,
-          "losses": 15,
+          "losses": 16,
           "ties": null,
-          "pct": ".444",
-          "streak": "W2",
-          "diff": "-96",
+          "pct": ".429",
+          "streak": "L1",
+          "diff": "-117",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
@@ -963,6 +951,12 @@
           "reason": "Hamstring"
         },
         {
+          "name": "Braden Smith",
+          "position": "G",
+          "status": "Day-to-day",
+          "reason": "Shoulder"
+        },
+        {
           "name": "Andrew Nembhard",
           "position": "G",
           "status": "Active",
@@ -993,9 +987,9 @@
         "status": "scheduled",
         "detail": "12/20 - 10:00 PM EST",
         "timeValid": true,
-        "phase": null,
+        "phase": "Pregame",
         "venue": "Intuit Dome",
-        "broadcast": "NBA League Pass",
+        "broadcast": "NBA League Pass, DAZN IND",
         "neutralSite": false,
         "home": {
           "id": "12",
@@ -1004,7 +998,7 @@
           "shortName": "Clippers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
         },
         "away": {
           "id": "11",
@@ -1013,7 +1007,7 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
         },
         "ours": "away"
       },
@@ -1986,9 +1980,9 @@
           "status": "scheduled",
           "detail": "12/20 - 10:00 PM EST",
           "timeValid": true,
-          "phase": null,
+          "phase": "Pregame",
           "venue": "Intuit Dome",
-          "broadcast": "NBA League Pass",
+          "broadcast": "NBA League Pass, DAZN IND",
           "neutralSite": false,
           "home": {
             "id": "12",
@@ -1997,7 +1991,7 @@
             "shortName": "Clippers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
           },
           "away": {
             "id": "11",
@@ -2006,7 +2000,7 @@
             "shortName": "Pacers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
           "ours": "away"
         },
@@ -14618,6 +14612,33 @@
                 "country": "Poland"
               }
             ]
+          },
+          {
+            "id": "401946505",
+            "weightClass": "Middleweight",
+            "status": "scheduled",
+            "detail": "2/13 - 5:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Vicente Luque",
+                "record": "24-13-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
+              },
+              {
+                "name": "Michal Oleksiejczuk",
+                "record": "22-10-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/pol.png",
+                "country": "Poland"
+              }
+            ]
           }
         ]
       },
@@ -14679,7 +14700,7 @@
               },
               {
                 "name": "Mike Perry",
-                "record": "15-8-0",
+                "record": "15-9-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "country": "USA"
