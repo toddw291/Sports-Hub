@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:06:22.815Z",
+  "updatedAt": "2026-12-21T20:12:23.198Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -16,55 +16,27 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-      "record": "4-9",
+      "record": "4-10",
       "wins": 4,
-      "losses": 9,
+      "losses": 10,
       "ties": 0,
-      "streak": "W1",
+      "streak": "L1",
       "seed": "13",
       "standingName": "AFC South",
       "conference": "American Football Conference",
       "standings": [
         {
-          "abbr": "TEN",
-          "name": "Titans",
-          "fullName": "Tennessee Titans",
-          "wins": 2,
-          "losses": 11,
-          "ties": 0,
-          "pct": ".154",
-          "streak": "L1",
-          "diff": "-110",
-          "seed": "14",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
-          "ours": false
-        },
-        {
           "abbr": "JAX",
           "name": "Jaguars",
           "fullName": "Jacksonville Jaguars",
-          "wins": 9,
+          "wins": 10,
           "losses": 4,
           "ties": 0,
-          "pct": ".692",
-          "streak": "W1",
-          "diff": "+137",
+          "pct": ".714",
+          "streak": "W2",
+          "diff": "+143",
           "seed": "3",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-          "ours": false
-        },
-        {
-          "abbr": "HOU",
-          "name": "Texans",
-          "fullName": "Houston Texans",
-          "wins": 5,
-          "losses": 8,
-          "ties": 0,
-          "pct": ".385",
-          "streak": "L2",
-          "diff": "+34",
-          "seed": "9",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "ours": false
         },
         {
@@ -72,14 +44,42 @@
           "name": "Colts",
           "fullName": "Indianapolis Colts",
           "wins": 4,
-          "losses": 9,
+          "losses": 10,
           "ties": 0,
-          "pct": ".308",
-          "streak": "W1",
-          "diff": "-63",
+          "pct": ".286",
+          "streak": "L1",
+          "diff": "-69",
           "seed": "13",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
           "ours": true
+        },
+        {
+          "abbr": "TEN",
+          "name": "Titans",
+          "fullName": "Tennessee Titans",
+          "wins": 3,
+          "losses": 11,
+          "ties": 0,
+          "pct": ".214",
+          "streak": "W1",
+          "diff": "-104",
+          "seed": "14",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+          "ours": false
+        },
+        {
+          "abbr": "HOU",
+          "name": "Texans",
+          "fullName": "Houston Texans",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pct": ".357",
+          "streak": "L3",
+          "diff": "+28",
+          "seed": "9",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+          "ours": false
         }
       ],
       "byeWeek": 13,
@@ -116,10 +116,22 @@
           "reason": "Hamstring"
         },
         {
-          "name": "Johnathan Edwards",
+          "name": "CJ Allen",
+          "position": "LB",
+          "status": "Doubtful",
+          "reason": "Hamstring"
+        },
+        {
+          "name": "Grover Stewart",
+          "position": "DT",
+          "status": "Doubtful",
+          "reason": "Calf"
+        },
+        {
+          "name": "Justin Walley",
           "position": "CB",
           "status": "Questionable",
-          "reason": "Illness"
+          "reason": "Concussion"
         },
         {
           "name": "Daniel Jones",
@@ -141,36 +153,66 @@
         }
       ],
       "nextGame": {
-        "id": "401873131",
-        "start": "2026-12-20T18:00Z",
+        "id": "401873145",
+        "start": "2026-12-26T21:30Z",
         "status": "scheduled",
-        "detail": "12/20 - 1:00 PM EST",
+        "detail": "12/26 - 4:30 PM EST",
         "timeValid": true,
-        "phase": "Pregame",
-        "venue": "Nissan Stadium",
-        "broadcast": "CBS",
+        "phase": null,
+        "venue": "Lucas Oil Stadium",
+        "broadcast": "NFL Net",
         "neutralSite": false,
         "home": {
-          "id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans",
-          "shortName": "Titans",
-          "score": null,
-          "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
-        },
-        "away": {
           "id": "11",
           "abbr": "IND",
           "name": "Indianapolis Colts",
           "shortName": "Colts",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
         },
-        "ours": "away"
+        "away": {
+          "id": "4",
+          "abbr": "CIN",
+          "name": "Cincinnati Bengals",
+          "shortName": "Bengals",
+          "score": null,
+          "winner": false,
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
+        },
+        "ours": "home"
       },
       "recent": [
+        {
+          "id": "401873131",
+          "start": "2026-12-20T18:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Nissan Stadium",
+          "broadcast": "CBS",
+          "neutralSite": false,
+          "home": {
+            "id": "10",
+            "abbr": "TEN",
+            "name": "Tennessee Titans",
+            "shortName": "Titans",
+            "score": "20",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indianapolis Colts",
+            "shortName": "Colts",
+            "score": "14",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401873114",
           "start": "2026-12-13T18:00Z",
@@ -288,36 +330,6 @@
             "score": "22",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png"
-          },
-          "ours": "home"
-        },
-        {
-          "id": "401873040",
-          "start": "2026-11-08T18:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Lucas Oil Stadium",
-          "broadcast": "Fox",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indianapolis Colts",
-            "shortName": "Colts",
-            "score": "23",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
-          },
-          "away": {
-            "id": "6",
-            "abbr": "DAL",
-            "name": "Dallas Cowboys",
-            "shortName": "Cowboys",
-            "score": "27",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png"
           },
           "ours": "home"
         }
@@ -716,10 +728,10 @@
         {
           "id": "401873131",
           "start": "2026-12-20T18:00Z",
-          "status": "scheduled",
-          "detail": "12/20 - 1:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "Nissan Stadium",
           "broadcast": "CBS",
           "neutralSite": false,
@@ -728,8 +740,8 @@
             "abbr": "TEN",
             "name": "Tennessee Titans",
             "shortName": "Titans",
-            "score": null,
-            "winner": false,
+            "score": "20",
+            "winner": true,
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png"
           },
           "away": {
@@ -737,7 +749,7 @@
             "abbr": "IND",
             "name": "Indianapolis Colts",
             "shortName": "Colts",
-            "score": null,
+            "score": "14",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
           },
@@ -843,11 +855,11 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "11-16",
-      "wins": 11,
+      "record": "12-16",
+      "wins": 12,
       "losses": 16,
       "ties": 0,
-      "streak": "L1",
+      "streak": "W1",
       "seed": "10",
       "standingName": "Central",
       "conference": "Eastern Conference",
@@ -857,11 +869,11 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 24,
+          "losses": 25,
           "ties": null,
-          "pct": ".172",
-          "streak": "L6",
-          "diff": "-304",
+          "pct": ".167",
+          "streak": "L7",
+          "diff": "-319",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -870,29 +882,15 @@
           "abbr": "CLE",
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
-          "wins": 11,
+          "wins": 12,
           "losses": 17,
           "ties": null,
-          "pct": ".393",
-          "streak": "L1",
-          "diff": "-71",
+          "pct": ".414",
+          "streak": "W1",
+          "diff": "-67",
           "seed": "11",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
-        },
-        {
-          "abbr": "IND",
-          "name": "Pacers",
-          "fullName": "Indiana Pacers",
-          "wins": 11,
-          "losses": 16,
-          "ties": null,
-          "pct": ".407",
-          "streak": "L1",
-          "diff": "-4",
-          "seed": "10",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "ours": true
         },
         {
           "abbr": "CHI",
@@ -904,20 +902,34 @@
           "pct": ".429",
           "streak": "L1",
           "diff": "-117",
-          "seed": "8",
+          "seed": "9",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
+        },
+        {
+          "abbr": "IND",
+          "name": "Pacers",
+          "fullName": "Indiana Pacers",
+          "wins": 12,
+          "losses": 16,
+          "ties": null,
+          "pct": ".429",
+          "streak": "W1",
+          "diff": "+4",
+          "seed": "10",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "ours": true
         },
         {
           "abbr": "DET",
           "name": "Pistons",
           "fullName": "Detroit Pistons",
           "wins": 16,
-          "losses": 11,
+          "losses": 12,
           "ties": null,
-          "pct": ".593",
-          "streak": "W1",
-          "diff": "+108",
+          "pct": ".571",
+          "streak": "L1",
+          "diff": "+105",
           "seed": "5",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
@@ -928,12 +940,6 @@
       "availability": [
         {
           "name": "Ben Sheppard",
-          "position": "G",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
-          "name": "Johnny Furphy",
           "position": "G",
           "status": "Out",
           "reason": "Knee"
@@ -982,23 +988,23 @@
         }
       ],
       "nextGame": {
-        "id": "401910158",
-        "start": "2026-12-21T03:00Z",
+        "id": "401910167",
+        "start": "2026-12-22T03:00Z",
         "status": "scheduled",
-        "detail": "12/20 - 10:00 PM EST",
+        "detail": "12/21 - 10:00 PM EST",
         "timeValid": true,
         "phase": "Pregame",
-        "venue": "Intuit Dome",
-        "broadcast": "NBA League Pass, DAZN IND",
+        "venue": "crypto.com Arena",
+        "broadcast": "NBA TV",
         "neutralSite": false,
         "home": {
-          "id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers",
-          "shortName": "Clippers",
+          "id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers",
+          "shortName": "Lakers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
         },
         "away": {
           "id": "11",
@@ -1012,6 +1018,36 @@
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401910158",
+          "start": "2026-12-21T03:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Intuit Dome",
+          "broadcast": "NBA League Pass",
+          "neutralSite": false,
+          "home": {
+            "id": "12",
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "shortName": "Clippers",
+            "score": "124",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "132",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401910130",
           "start": "2026-12-18T00:00Z",
@@ -1131,36 +1167,6 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
-        },
-        {
-          "id": "401937103",
-          "start": "2026-12-08T00:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Gainbridge Fieldhouse",
-          "broadcast": "NBCSN",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "138",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "away": {
-            "id": "14",
-            "abbr": "MIA",
-            "name": "Miami Heat",
-            "shortName": "Heat",
-            "score": "110",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png"
-          },
-          "ours": "home"
         }
       ],
       "schedule": [
@@ -1977,30 +1983,30 @@
         {
           "id": "401910158",
           "start": "2026-12-21T03:00Z",
-          "status": "scheduled",
-          "detail": "12/20 - 10:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "Intuit Dome",
-          "broadcast": "NBA League Pass, DAZN IND",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "12",
             "abbr": "LAC",
             "name": "LA Clippers",
             "shortName": "Clippers",
-            "score": null,
+            "score": "124",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
           },
           "away": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "score": "132",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -2010,7 +2016,7 @@
           "status": "scheduled",
           "detail": "12/21 - 10:00 PM EST",
           "timeValid": true,
-          "phase": null,
+          "phase": "Pregame",
           "venue": "crypto.com Arena",
           "broadcast": "NBA TV",
           "neutralSite": false,
@@ -2021,7 +2027,7 @@
             "shortName": "Lakers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
           },
           "away": {
             "id": "11",
@@ -2030,7 +2036,7 @@
             "shortName": "Pacers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
           "ours": "away"
         },
