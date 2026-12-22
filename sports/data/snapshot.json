@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T20:12:23.198Z",
+  "updatedAt": "2026-12-22T17:57:20.511Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -40,6 +40,20 @@
           "ours": false
         },
         {
+          "abbr": "HOU",
+          "name": "Texans",
+          "fullName": "Houston Texans",
+          "wins": 5,
+          "losses": 9,
+          "ties": 0,
+          "pct": ".357",
+          "streak": "L3",
+          "diff": "+28",
+          "seed": "9",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+          "ours": false
+        },
+        {
           "abbr": "IND",
           "name": "Colts",
           "fullName": "Indianapolis Colts",
@@ -66,42 +80,28 @@
           "seed": "14",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
           "ours": false
-        },
-        {
-          "abbr": "HOU",
-          "name": "Texans",
-          "fullName": "Houston Texans",
-          "wins": 5,
-          "losses": 9,
-          "ties": 0,
-          "pct": ".357",
-          "streak": "L3",
-          "diff": "+28",
-          "seed": "9",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-          "ours": false
         }
       ],
       "byeWeek": 13,
       "seasonState": "Regular season",
       "availability": [
         {
-          "name": "Arden Key",
-          "position": "DE",
-          "status": "Out",
-          "reason": "Ankle"
-        },
-        {
-          "name": "Drew Ogletree",
-          "position": "TE",
-          "status": "Out",
-          "reason": "Knee"
-        },
-        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
           "reason": "Heel"
+        },
+        {
+          "name": "CJ Allen",
+          "position": "LB",
+          "status": "IR",
+          "reason": "Hamstring"
+        },
+        {
+          "name": "Grover Stewart",
+          "position": "DT",
+          "status": "IR",
+          "reason": "Calf"
         },
         {
           "name": "Sauce Gardner",
@@ -116,16 +116,16 @@
           "reason": "Hamstring"
         },
         {
-          "name": "CJ Allen",
-          "position": "LB",
-          "status": "Doubtful",
-          "reason": "Hamstring"
+          "name": "Arden Key",
+          "position": "DE",
+          "status": "Questionable",
+          "reason": "Ankle"
         },
         {
-          "name": "Grover Stewart",
-          "position": "DT",
-          "status": "Doubtful",
-          "reason": "Calf"
+          "name": "Drew Ogletree",
+          "position": "TE",
+          "status": "Questionable",
+          "reason": "Knee"
         },
         {
           "name": "Justin Walley",
@@ -855,12 +855,12 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "12-16",
+      "record": "12-17",
       "wins": 12,
-      "losses": 16,
+      "losses": 17,
       "ties": 0,
-      "streak": "W1",
-      "seed": "10",
+      "streak": "L1",
+      "seed": "11",
       "standingName": "Central",
       "conference": "Eastern Conference",
       "standings": [
@@ -869,27 +869,13 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 25,
+          "losses": 26,
           "ties": null,
-          "pct": ".167",
-          "streak": "L7",
-          "diff": "-319",
+          "pct": ".161",
+          "streak": "L8",
+          "diff": "-334",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
-          "ours": false
-        },
-        {
-          "abbr": "CLE",
-          "name": "Cavaliers",
-          "fullName": "Cleveland Cavaliers",
-          "wins": 12,
-          "losses": 17,
-          "ties": null,
-          "pct": ".414",
-          "streak": "W1",
-          "diff": "-67",
-          "seed": "11",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
         },
         {
@@ -897,12 +883,12 @@
           "name": "Bulls",
           "fullName": "Chicago Bulls",
           "wins": 12,
-          "losses": 16,
+          "losses": 17,
           "ties": null,
-          "pct": ".429",
-          "streak": "L1",
-          "diff": "-117",
-          "seed": "9",
+          "pct": ".414",
+          "streak": "L2",
+          "diff": "-123",
+          "seed": "10",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
         },
@@ -911,14 +897,28 @@
           "name": "Pacers",
           "fullName": "Indiana Pacers",
           "wins": 12,
-          "losses": 16,
+          "losses": 17,
           "ties": null,
-          "pct": ".429",
-          "streak": "W1",
-          "diff": "+4",
-          "seed": "10",
+          "pct": ".414",
+          "streak": "L1",
+          "diff": "+3",
+          "seed": "11",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "ours": true
+        },
+        {
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "fullName": "Cleveland Cavaliers",
+          "wins": 13,
+          "losses": 17,
+          "ties": null,
+          "pct": ".433",
+          "streak": "W2",
+          "diff": "-60",
+          "seed": "8",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+          "ours": false
         },
         {
           "abbr": "DET",
@@ -960,7 +960,13 @@
           "name": "Braden Smith",
           "position": "G",
           "status": "Day-to-day",
-          "reason": "Shoulder"
+          "reason": "Illness"
+        },
+        {
+          "name": "T.J. McConnell",
+          "position": "G",
+          "status": "Day-to-day",
+          "reason": "Hamstring"
         },
         {
           "name": "Andrew Nembhard",
@@ -979,32 +985,26 @@
           "position": "F",
           "status": "Active",
           "reason": null
-        },
-        {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Active",
-          "reason": null
         }
       ],
       "nextGame": {
-        "id": "401910167",
-        "start": "2026-12-22T03:00Z",
+        "id": "401910183",
+        "start": "2026-12-24T02:00Z",
         "status": "scheduled",
-        "detail": "12/21 - 10:00 PM EST",
+        "detail": "12/23 - 9:00 PM EST",
         "timeValid": true,
-        "phase": "Pregame",
-        "venue": "crypto.com Arena",
-        "broadcast": "NBA TV",
+        "phase": null,
+        "venue": "Mortgage Matchup Center",
+        "broadcast": "NBA League Pass",
         "neutralSite": false,
         "home": {
-          "id": "13",
-          "abbr": "LAL",
-          "name": "Los Angeles Lakers",
-          "shortName": "Lakers",
+          "id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns",
+          "shortName": "Suns",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
         },
         "away": {
           "id": "11",
@@ -1013,11 +1013,41 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401910167",
+          "start": "2026-12-22T03:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "crypto.com Arena",
+          "broadcast": "NBA TV",
+          "neutralSite": false,
+          "home": {
+            "id": "13",
+            "abbr": "LAL",
+            "name": "Los Angeles Lakers",
+            "shortName": "Lakers",
+            "score": "109",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "108",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401910158",
           "start": "2026-12-21T03:00Z",
@@ -1137,36 +1167,6 @@
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
           },
           "ours": "home"
-        },
-        {
-          "id": "401937109",
-          "start": "2026-12-11T00:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Capital One Arena",
-          "broadcast": "MNMT",
-          "neutralSite": false,
-          "home": {
-            "id": "27",
-            "abbr": "WSH",
-            "name": "Washington Wizards",
-            "shortName": "Wizards",
-            "score": "106",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png"
-          },
-          "away": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "105",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "ours": "away"
         }
       ],
       "schedule": [
@@ -2013,10 +2013,10 @@
         {
           "id": "401910167",
           "start": "2026-12-22T03:00Z",
-          "status": "scheduled",
-          "detail": "12/21 - 10:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "crypto.com Arena",
           "broadcast": "NBA TV",
           "neutralSite": false,
@@ -2025,18 +2025,18 @@
             "abbr": "LAL",
             "name": "Los Angeles Lakers",
             "shortName": "Lakers",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png"
+            "score": "109",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png"
           },
           "away": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
+            "score": "108",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
