@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T17:52:56.475Z",
+  "updatedAt": "2026-12-24T17:41:44.480Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -116,14 +116,8 @@
           "reason": "Hamstring"
         },
         {
-          "name": "Arden Key",
-          "position": "DE",
-          "status": "Questionable",
-          "reason": "Ankle"
-        },
-        {
-          "name": "Drew Ogletree",
-          "position": "TE",
+          "name": "Anthony Gould",
+          "position": "WR",
           "status": "Questionable",
           "reason": "Knee"
         },
@@ -132,12 +126,6 @@
           "position": "CB",
           "status": "Questionable",
           "reason": "Concussion"
-        },
-        {
-          "name": "Micheal Clemons",
-          "position": "DE",
-          "status": "Questionable",
-          "reason": "Elbow"
         },
         {
           "name": "Daniel Jones",
@@ -861,12 +849,12 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "12-17",
-      "wins": 12,
+      "record": "13-17",
+      "wins": 13,
       "losses": 17,
       "ties": 0,
-      "streak": "L1",
-      "seed": "11",
+      "streak": "W1",
+      "seed": "10",
       "standingName": "Central",
       "conference": "Eastern Conference",
       "standings": [
@@ -875,11 +863,11 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 26,
+          "losses": 27,
           "ties": null,
-          "pct": ".161",
-          "streak": "L8",
-          "diff": "-334",
+          "pct": ".156",
+          "streak": "L9",
+          "diff": "-342",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -888,13 +876,13 @@
           "abbr": "CHI",
           "name": "Bulls",
           "fullName": "Chicago Bulls",
-          "wins": 12,
+          "wins": 13,
           "losses": 17,
           "ties": null,
-          "pct": ".414",
-          "streak": "L2",
-          "diff": "-123",
-          "seed": "10",
+          "pct": ".433",
+          "streak": "W1",
+          "diff": "-90",
+          "seed": "9",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
         },
@@ -902,13 +890,13 @@
           "abbr": "IND",
           "name": "Pacers",
           "fullName": "Indiana Pacers",
-          "wins": 12,
+          "wins": 13,
           "losses": 17,
           "ties": null,
-          "pct": ".414",
-          "streak": "L1",
-          "diff": "+3",
-          "seed": "11",
+          "pct": ".433",
+          "streak": "W1",
+          "diff": "+32",
+          "seed": "10",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
           "ours": true
         },
@@ -916,12 +904,12 @@
           "abbr": "CLE",
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
-          "wins": 13,
+          "wins": 14,
           "losses": 17,
           "ties": null,
-          "pct": ".433",
-          "streak": "W2",
-          "diff": "-60",
+          "pct": ".452",
+          "streak": "W3",
+          "diff": "-47",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
@@ -931,11 +919,11 @@
           "name": "Pistons",
           "fullName": "Detroit Pistons",
           "wins": 17,
-          "losses": 12,
+          "losses": 13,
           "ties": null,
-          "pct": ".586",
-          "streak": "W1",
-          "diff": "+115",
+          "pct": ".567",
+          "streak": "L1",
+          "diff": "+88",
           "seed": "5",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
@@ -951,6 +939,12 @@
           "reason": "Knee"
         },
         {
+          "name": "Braden Smith",
+          "position": "G",
+          "status": "Out",
+          "reason": "Illness"
+        },
+        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -960,30 +954,6 @@
           "name": "Tyrese Haliburton",
           "position": "G",
           "status": "Out",
-          "reason": "Hamstring"
-        },
-        {
-          "name": "Braden Smith",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Illness"
-        },
-        {
-          "name": "Ivica Zubac",
-          "position": "C",
-          "status": "Day-to-day",
-          "reason": "Ankle"
-        },
-        {
-          "name": "Johnny Furphy",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Knee"
-        },
-        {
-          "name": "T.J. McConnell",
-          "position": "G",
-          "status": "Day-to-day",
           "reason": "Hamstring"
         },
         {
@@ -1003,26 +973,32 @@
           "position": "F",
           "status": "Active",
           "reason": null
+        },
+        {
+          "name": "T.J. McConnell",
+          "position": "G",
+          "status": "Active",
+          "reason": null
         }
       ],
       "nextGame": {
-        "id": "401910183",
-        "start": "2026-12-24T02:00Z",
+        "id": "401910189",
+        "start": "2026-12-26T22:00Z",
         "status": "scheduled",
-        "detail": "12/23 - 9:00 PM EST",
+        "detail": "12/26 - 5:00 PM EST",
         "timeValid": true,
-        "phase": "Pregame",
-        "venue": "Mortgage Matchup Center",
-        "broadcast": "NBA League Pass, DAZN IND",
+        "phase": null,
+        "venue": "Delta Center",
+        "broadcast": "NBA League Pass",
         "neutralSite": false,
         "home": {
-          "id": "21",
-          "abbr": "PHX",
-          "name": "Phoenix Suns",
-          "shortName": "Suns",
+          "id": "26",
+          "abbr": "UTAH",
+          "name": "Utah Jazz",
+          "shortName": "Jazz",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png"
         },
         "away": {
           "id": "11",
@@ -1031,11 +1007,41 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
         "ours": "away"
       },
       "recent": [
+        {
+          "id": "401910183",
+          "start": "2026-12-24T02:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Mortgage Matchup Center",
+          "broadcast": "NBA League Pass",
+          "neutralSite": false,
+          "home": {
+            "id": "21",
+            "abbr": "PHX",
+            "name": "Phoenix Suns",
+            "shortName": "Suns",
+            "score": "82",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
+          },
+          "away": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "111",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "ours": "away"
+        },
         {
           "id": "401910167",
           "start": "2026-12-22T03:00Z",
@@ -1153,36 +1159,6 @@
             "score": "106",
             "winner": false,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png"
-          },
-          "ours": "home"
-        },
-        {
-          "id": "401910100",
-          "start": "2026-12-13T22:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Gainbridge Fieldhouse",
-          "broadcast": "DAZN IND",
-          "neutralSite": false,
-          "home": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "122",
-            "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "away": {
-            "id": "8",
-            "abbr": "DET",
-            "name": "Detroit Pistons",
-            "shortName": "Pistons",
-            "score": "108",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png"
           },
           "ours": "home"
         }
@@ -2061,30 +2037,30 @@
         {
           "id": "401910183",
           "start": "2026-12-24T02:00Z",
-          "status": "scheduled",
-          "detail": "12/23 - 9:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "Mortgage Matchup Center",
-          "broadcast": "NBA League Pass, DAZN IND",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "21",
             "abbr": "PHX",
             "name": "Phoenix Suns",
             "shortName": "Suns",
-            "score": null,
+            "score": "82",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png"
           },
           "away": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "score": "111",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
         },
@@ -10514,397 +10490,6 @@
       }
     ],
     "schedule": [
-      {
-        "id": "600061267",
-        "name": "UFC 333: Volkanovski vs. Evloev",
-        "shortName": "UFC 333",
-        "start": "2026-10-24T14:00Z",
-        "status": "final",
-        "detail": "Final",
-        "timeValid": true,
-        "venue": "Etihad Arena, Abu Dhabi",
-        "broadcast": "Paramount+",
-        "fights": [
-          {
-            "id": "401911632",
-            "weightClass": "Featherweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R2 4:54",
-            "note": null,
-            "mainEvent": true,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Alexander Volkanovski",
-                "record": "29-4-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-                "country": "Australia"
-              },
-              {
-                "name": "Movsar Evloev",
-                "record": "20-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              }
-            ]
-          },
-          {
-            "id": "401911633",
-            "weightClass": "Bantamweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Merab Dvalishvili",
-                "record": "21-6-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/geo.png",
-                "country": "Georgia"
-              },
-              {
-                "name": "Petr Yan",
-                "record": "21-5-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              }
-            ]
-          },
-          {
-            "id": "401911634",
-            "weightClass": "Flyweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R1 4:28",
-            "note": null,
-            "mainEvent": false,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Ramazan Temirov",
-                "record": "20-4-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/uzb.png",
-                "country": "Uzbekistan"
-              },
-              {
-                "name": "Lone'er Kavanagh",
-                "record": "11-2-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/eng.png",
-                "country": "England"
-              }
-            ]
-          },
-          {
-            "id": "401911635",
-            "weightClass": "Heavyweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Alexander Volkov",
-                "record": "41-11-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              },
-              {
-                "name": "Rizvan Kuniev",
-                "record": "14-4-1",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              }
-            ]
-          },
-          {
-            "id": "401929495",
-            "weightClass": "Featherweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R1 1:14",
-            "note": null,
-            "mainEvent": false,
-            "card": "main",
-            "fighters": [
-              {
-                "name": "Aaron Pico",
-                "record": "15-5-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              },
-              {
-                "name": "Losene Keita",
-                "record": "17-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-                "country": "Belgium"
-              }
-            ]
-          },
-          {
-            "id": "401911637",
-            "weightClass": "Light Heavyweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R1 2:40",
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Azamat Murzakanov",
-                "record": "16-2-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              },
-              {
-                "name": "Dominick Reyes",
-                "record": "17-5-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              }
-            ]
-          },
-          {
-            "id": "401911639",
-            "weightClass": "Light Heavyweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R1 2:38",
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Nikita Krylov",
-                "record": "31-13-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              },
-              {
-                "name": "Abdul-Rakhman Yakhyaev",
-                "record": "11-0-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tur.png",
-                "country": "Türkiye"
-              }
-            ]
-          },
-          {
-            "id": "401911638",
-            "weightClass": "Middleweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Submission",
-            "finish": "R1 1:44",
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Abus Magomedov",
-                "record": "30-7-1",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ger.png",
-                "country": "Germany"
-              },
-              {
-                "name": "Cam Rowston",
-                "record": "15-4-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-                "country": "Australia"
-              }
-            ]
-          },
-          {
-            "id": "401911640",
-            "weightClass": "Lightweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Grant Dawson",
-                "record": "25-3-1",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              },
-              {
-                "name": "Nurullo Aliev",
-                "record": "12-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/tjk.png",
-                "country": "Tajikistan"
-              }
-            ]
-          },
-          {
-            "id": "401928047",
-            "weightClass": "Bantamweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Colby Thicknesse",
-                "record": "10-1-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-                "country": "Australia"
-              },
-              {
-                "name": "Asaf Chopurov",
-                "record": "11-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              }
-            ]
-          },
-          {
-            "id": "401930357",
-            "weightClass": "Middleweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Abubakar Vagaev",
-                "record": "26-4-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/rus.png",
-                "country": "Russia"
-              },
-              {
-                "name": "Jacob Malkoun",
-                "record": "10-4-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/aus.png",
-                "country": "Australia"
-              }
-            ]
-          },
-          {
-            "id": "401930915",
-            "weightClass": "Featherweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Daniel Santos",
-                "record": "15-3-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              },
-              {
-                "name": "Bolaji Oki",
-                "record": "10-5-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bel.png",
-                "country": "Belgium"
-              }
-            ]
-          },
-          {
-            "id": "401930916",
-            "weightClass": "Lightweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "KO/TKO",
-            "finish": "R1 3:54",
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Noah Gugnon",
-                "record": "10-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/fra.png",
-                "country": "France"
-              },
-              {
-                "name": "Kody Steele",
-                "record": "9-1-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              }
-            ]
-          },
-          {
-            "id": "401930917",
-            "weightClass": "W Strawweight",
-            "status": "final",
-            "detail": "Final",
-            "method": "Decision",
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Nicolle Caliari",
-                "record": "9-5-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              },
-              {
-                "name": "Iasmin Lucindo",
-                "record": "19-6-0",
-                "winner": true,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              }
-            ]
-          }
-        ]
-      },
       {
         "id": "600061420",
         "name": "UFC Fight Night: Moicano vs. Nolan",
