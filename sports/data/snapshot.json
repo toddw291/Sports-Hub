@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T17:41:44.480Z",
+  "updatedAt": "2026-12-25T17:41:23.001Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -43,12 +43,12 @@
           "abbr": "HOU",
           "name": "Texans",
           "fullName": "Houston Texans",
-          "wins": 5,
+          "wins": 6,
           "losses": 9,
           "ties": 0,
-          "pct": ".357",
-          "streak": "L3",
-          "diff": "+28",
+          "pct": ".400",
+          "streak": "W1",
+          "diff": "+32",
           "seed": "9",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
           "ours": false
@@ -86,6 +86,12 @@
       "seasonState": "Regular season",
       "availability": [
         {
+          "name": "Justin Walley",
+          "position": "CB",
+          "status": "Out",
+          "reason": "Concussion"
+        },
+        {
           "name": "Akeem Davis-Gaither",
           "position": "LB",
           "status": "IR",
@@ -114,18 +120,6 @@
           "position": "TE",
           "status": "IR",
           "reason": "Hamstring"
-        },
-        {
-          "name": "Anthony Gould",
-          "position": "WR",
-          "status": "Questionable",
-          "reason": "Knee"
-        },
-        {
-          "name": "Justin Walley",
-          "position": "CB",
-          "status": "Questionable",
-          "reason": "Concussion"
         },
         {
           "name": "Daniel Jones",
@@ -939,12 +933,6 @@
           "reason": "Knee"
         },
         {
-          "name": "Braden Smith",
-          "position": "G",
-          "status": "Out",
-          "reason": "Illness"
-        },
-        {
           "name": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -955,6 +943,12 @@
           "position": "G",
           "status": "Out",
           "reason": "Hamstring"
+        },
+        {
+          "name": "Braden Smith",
+          "position": "G",
+          "status": "Day-to-day",
+          "reason": "Illness"
         },
         {
           "name": "Andrew Nembhard",
