@@ -519,6 +519,8 @@ test("format json and markdown", () => {
   assert.match(md, /## colts/);
   assert.match(md, /## UFC/);
   assert.match(md, /Weekly games/);
+  assert.match(md, /Mon, Dec 28, 2026 8:00 PM ET/);
+  assert.match(md, /Tue, Dec 29, 2026 7:00 PM ET/);
 });
 
 test("parseArgs reads CLI flags", () => {
@@ -809,7 +811,147 @@ test("diffSchedule compares instants, status changes, and removals", () => {
   });
   assert.equal(changes.some((c) => c.id === "same-instant"), false);
   assert.equal(changes.find((c) => c.id === "postponed-same-start")?.type, "status_changed");
-  assert.equal(changes.find((c) => c.id === "became-final")?.type, "removed");
+  assert.equal(changes.some((c) => c.id === "became-final"), false);
+});
+
+test("finals are not schedule removals; missing/canceled games still surface", () => {
+  const prior = [
+    summarizeGame(game({
+      id: "kicked-off",
+      start: "2026-12-28T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "moved-then-final",
+      start: "2026-12-28T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "canceled-game",
+      start: "2026-12-29T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "vanished",
+      start: "2026-12-30T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+  ];
+  const lookup = new Map([
+    ["kicked-off", summarizeGame(game({
+      id: "kicked-off",
+      start: "2026-12-28T18:00:00.000Z",
+      status: "final",
+    }))],
+    ["moved-then-final", summarizeGame(game({
+      id: "moved-then-final",
+      start: "2026-12-28T21:25:00.000Z",
+      status: "final",
+    }))],
+    ["canceled-game", summarizeGame(game({
+      id: "canceled-game",
+      start: "2026-12-29T18:00:00.000Z",
+      status: "canceled",
+    }))],
+  ]);
+  const changes = diffSchedule([], prior, {
+    teamId: "colts",
+    currentLookup: lookup,
+  });
+  assert.equal(changes.some((c) => c.id === "kicked-off"), false);
+  assert.equal(changes.find((c) => c.id === "moved-then-final")?.type, "time_changed");
+  assert.equal(changes.find((c) => c.id === "canceled-game")?.type, "status_changed");
+  assert.equal(changes.find((c) => c.id === "vanished")?.type, "removed");
+});
+
+test("unreported 7-day finals stay unseen until the brief surfaces them", () => {
+  const thursday = game({
+    id: "colts-thu",
+    start: "2026-12-25T01:20:00.000Z",
+    status: "final",
+    home: { abbr: "IND", score: "17", winner: false },
+    away: { abbr: "SEA", score: "24", winner: true },
+  });
+  const saturday = game({
+    id: "colts-sat",
+    start: "2026-12-26T21:30:00.000Z",
+    status: "final",
+  });
+  const snap = snapshot({
+    teams: [
+      team("colts", { schedule: [thursday, saturday], recent: [] }),
+      team("pacers"),
+      team("reds"),
+    ],
+  });
+  const emptyPrior = {
+    schemaVersion: 1,
+    teams: {
+      colts: { injuries: [], schedule: [], seenFinalGameIds: [] },
+      pacers: { injuries: [], schedule: [], seenFinalGameIds: [] },
+      reds: { injuries: [], schedule: [], seenFinalGameIds: [] },
+    },
+    ufc: { schedule: [], seenFinalGameIds: [] },
+  };
+  const sunday = buildDailyBrief({
+    snapshot: snap,
+    priorState: emptyPrior,
+    now: "2026-12-27T18:00:00.000Z",
+  });
+  assert.equal(sunday.teams.colts.lastCompletedGame.id, "colts-sat");
+  assert.equal(sunday.teams.colts.recentGames.some((g) => g.id === "colts-thu"), false);
+  assert.equal(sunday.state.teams.colts.seenFinalGameIds.includes("colts-sat"), true);
+  assert.equal(sunday.state.teams.colts.seenFinalGameIds.includes("colts-thu"), false);
+
+  const monday = buildDailyBrief({
+    snapshot: snap,
+    priorState: sunday.state,
+    now: MONDAY,
+  });
+  assert.equal(monday.dayMode.includeColtsMondayRecap, true);
+  const thu = monday.teams.colts.mondayRecapGames.find((g) => g.id === "colts-thu");
+  assert.ok(thu);
+  assert.equal(thu.isNew, true);
+});
+
+test("Monday recap includes a prior Monday night game outside rolling 7 days", () => {
+  const priorMondayNight = game({
+    id: "colts-mnf",
+    start: "2026-12-22T01:20:00.000Z",
+    status: "final",
+    home: { abbr: "IND", score: "20", winner: true },
+    away: { abbr: "PIT", score: "17", winner: false },
+  });
+  // Monday 9:00 PM ET is more than 7*24h after prior Monday 8:20 PM ET.
+  const brief = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", {
+          recent: [],
+          schedule: [
+            priorMondayNight,
+            game({
+              id: "next-colts",
+              start: "2027-01-03T18:00:00.000Z",
+              status: "scheduled",
+              home: { abbr: "CLE", score: null, winner: false },
+              away: { abbr: "IND", score: null, winner: false },
+              ours: "away",
+            }),
+          ],
+        }),
+        team("pacers"),
+        team("reds"),
+      ],
+    }),
+    now: "2026-12-29T02:00:00.000Z",
+  });
+  assert.equal(brief.dayMode.includeColtsMondayRecap, true);
+  assert.ok(brief.teams.colts.mondayRecapGames.some((g) => g.id === "colts-mnf"));
 });
 
 test("changesSummary includes injury updates alongside schedule changes", () => {
@@ -855,7 +997,7 @@ test("changesSummary includes injury updates alongside schedule changes", () => 
   assert.match(next.changesSummary, /injury change/i);
 });
 
-test("Monday Colts recap uses 7-day window for Thursday/Saturday finals", () => {
+test("Monday Colts recap uses prior ET week for Thursday/Saturday finals", () => {
   // Thursday night ET final — outside 36h from Monday 1 PM ET, inside 7 days.
   const thursdayFinal = game({
     id: "colts-thursday",
@@ -922,5 +1064,5 @@ test("Monday Colts recap uses 7-day window for Thursday/Saturday finals", () => 
   });
   assert.equal(empty.teams.colts.lastCompletedGame, null);
   assert.deepEqual(empty.teams.colts.mondayRecapGames, []);
-  assert.ok(empty.warnings.some((w) => /no Colts final within 7 days/i.test(w)));
+  assert.ok(empty.warnings.some((w) => /no Colts final in the prior Mon–Sun ET week/i.test(w)));
 });

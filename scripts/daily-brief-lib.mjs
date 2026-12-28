@@ -256,6 +256,22 @@ function finalsInWindow(schedule, now, timeZone, windowMs) {
     .map((game) => summarizeGame(game, timeZone));
 }
 
+function priorWeekWindow(now, timeZone) {
+  const { monday } = weekWindow(now, timeZone);
+  const priorMonday = addDaysYmd(monday, -7);
+  const priorSunday = addDaysYmd(monday, -1);
+  return { monday: priorMonday, sunday: priorSunday };
+}
+
+function finalsInPriorEtWeek(schedule, now, timeZone) {
+  const { monday, sunday } = priorWeekWindow(now, timeZone);
+  return asArray(schedule)
+    .filter((game) => game.status === "final" && inYmdRange(game.start, monday, sunday, timeZone))
+    .slice()
+    .sort((a, b) => String(b.start).localeCompare(String(a.start)))
+    .map((game) => summarizeGame(game, timeZone));
+}
+
 function tbdGames(schedule, timeZone) {
   return asArray(schedule)
     .filter((game) => (game.status === "scheduled" || game.status === "postponed") && game.timeValid === false)
@@ -329,6 +345,41 @@ function sameInstant(a, b) {
   return left === right;
 }
 
+function scheduleSnapshot(game) {
+  return {
+    start: game.start,
+    startEt: game.startEt ?? null,
+    timeValid: game.timeValid,
+    status: game.status,
+  };
+}
+
+function diffOneGame(old, game, { kind, teamId, timeZone }) {
+  const base = { kind, teamId, id: String(game.id), game };
+  const from = scheduleSnapshot(old);
+  const to = scheduleSnapshot(game);
+  const wasTbd = old.timeValid === false;
+  const nowValid = game.timeValid !== false;
+  if (wasTbd && nowValid) {
+    return { ...base, type: "tbd_resolved", from, to };
+  }
+  const oldDay = zonedYmd(old.start, timeZone);
+  const newDay = zonedYmd(game.start, timeZone);
+  if (oldDay && newDay && oldDay !== newDay) {
+    return { ...base, type: "date_changed", from, to };
+  }
+  if (!sameInstant(old.start, game.start)) {
+    return { ...base, type: "time_changed", from, to };
+  }
+  if (old.status && game.status && old.status !== game.status && isTrackableStatus(game.status)) {
+    return { ...base, type: "status_changed", from, to };
+  }
+  if (game.status === "canceled") {
+    return { ...base, type: "status_changed", from, to };
+  }
+  return null;
+}
+
 export function diffSchedule(currentGames, priorGames, {
   teamId = null,
   kind = "game",
@@ -347,72 +398,50 @@ export function diffSchedule(currentGames, priorGames, {
 
   for (const game of curr) {
     const old = prevById.get(String(game.id));
-    const base = {
-      kind,
-      teamId,
-      id: String(game.id),
-      game,
-    };
     if (!old) {
-      changes.push({ ...base, type: "added" });
+      changes.push({ kind, teamId, id: String(game.id), game, type: "added" });
       continue;
     }
-    const wasTbd = old.timeValid === false;
-    const nowValid = game.timeValid !== false;
-    if (wasTbd && nowValid) {
-      changes.push({
-        ...base,
-        type: "tbd_resolved",
-        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
-        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
-      });
-      continue;
-    }
-    const oldDay = zonedYmd(old.start, timeZone);
-    const newDay = zonedYmd(game.start, timeZone);
-    if (oldDay && newDay && oldDay !== newDay) {
-      changes.push({
-        ...base,
-        type: "date_changed",
-        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
-        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
-      });
-      continue;
-    }
-    if (!sameInstant(old.start, game.start)) {
-      changes.push({
-        ...base,
-        type: "time_changed",
-        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
-        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
-      });
-      continue;
-    }
-    if (old.status && game.status && old.status !== game.status) {
-      changes.push({
-        ...base,
-        type: "status_changed",
-        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
-        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
-      });
-    }
+    const change = diffOneGame(old, game, { kind, teamId, timeZone });
+    if (change) changes.push(change);
   }
 
   for (const old of prev) {
     const id = String(old.id);
     if (currById.has(id)) continue;
     const current = lookup.get(id) || null;
-    changes.push({
-      kind,
-      teamId,
-      id,
-      type: "removed",
-      game: current || old,
-      from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
-      to: current
-        ? { start: current.start, startEt: current.startEt ?? null, timeValid: current.timeValid, status: current.status }
-        : null,
-    });
+    if (!current) {
+      changes.push({
+        kind,
+        teamId,
+        id,
+        type: "removed",
+        game: old,
+        from: scheduleSnapshot(old),
+        to: null,
+      });
+      continue;
+    }
+    // in/final are results, not schedule removals. Still compare kickoff if it moved.
+    if (current.status === "in" || current.status === "final") {
+      const change = diffOneGame(old, current, { kind, teamId, timeZone });
+      if (change && change.type !== "status_changed") changes.push(change);
+      continue;
+    }
+    if (current.status === "canceled") {
+      changes.push({
+        kind,
+        teamId,
+        id,
+        type: "status_changed",
+        game: current,
+        from: scheduleSnapshot(old),
+        to: scheduleSnapshot(current),
+      });
+      continue;
+    }
+    const change = diffOneGame(old, current, { kind, teamId, timeZone });
+    if (change) changes.push(change);
   }
   return changes;
 }
@@ -495,13 +524,19 @@ function buildTeamBrief(team, prior, now, timeZone, {
   const { injuries, injuryChanges } = resolveInjuries(team, prior, firstRun, warnings);
   const recent = recentGames(team.schedule, now, timeZone, RECENT_GAME_MS)
     .map((game) => markIsNew(game, priorSeen, firstRun));
-  const recapWindow = finalsInWindow(team.schedule, now, timeZone, COLTS_RECAP_MS)
+  const lastWindow = finalsInWindow(team.schedule, now, timeZone, COLTS_RECAP_MS)
     .map((game) => markIsNew(game, priorSeen, firstRun));
-  const lastCompletedGame = recapWindow[0] || null;
+  const lastCompletedGame = lastWindow[0] || null;
+  const recapWindow = includeMondayRecap
+    ? finalsInPriorEtWeek(team.schedule, now, timeZone)
+      .map((game) => markIsNew(game, priorSeen, firstRun))
+    : [];
   const next = summarizeGame(team.nextGame, timeZone);
   const tbds = tbdGames(team.schedule, timeZone);
+  // Only mark finals that this brief actually surfaces.
   const reportedIds = [
     ...recent.map((game) => game.id),
+    ...(lastCompletedGame ? [lastCompletedGame.id] : []),
     ...recapWindow.map((game) => game.id),
   ];
   const result = {
@@ -613,7 +648,7 @@ function collectWarnings(snapshot, teams, dayMode) {
     const recap = asArray(teams?.colts?.mondayRecapGames);
     const last = teams?.colts?.lastCompletedGame;
     if (!recap.length && !last) {
-      warnings.push("Monday Colts recap enabled but no Colts final within 7 days.");
+      warnings.push("Monday Colts recap enabled but no Colts final in the prior Mon–Sun ET week.");
     }
   }
   return warnings;
@@ -820,7 +855,7 @@ export function formatDailyBrief(brief, format = "json") {
     lines.push(`- Next: ${nextLabel}`);
     lines.push(`- Recent (36h): ${team.recentGames.length}`);
     if (team.lastCompletedGame) {
-      lines.push(`- Last completed (7d): ${team.lastCompletedGame.id} (${team.lastCompletedGame.startEt?.dateLabel ?? ""})`);
+      lines.push(`- Last completed: ${team.lastCompletedGame.id} (${team.lastCompletedGame.startEt?.dateLabel ?? ""})`);
     }
     if (team.mondayRecapGames) {
       lines.push(`- Monday recap games: ${team.mondayRecapGames.length}`);
@@ -838,9 +873,10 @@ export function formatDailyBrief(brief, format = "json") {
   for (const game of brief.mondayWeeklyGames.games) {
     const label = game.name
       || `${game.away?.abbr ?? "?"} @ ${game.home?.abbr ?? "?"}`;
-    const when = game.startEt?.timeLabel === "TBD"
-      ? `${game.startEt.dateLabel} TBD`
-      : (game.startEt?.timeLabel || game.start);
+    const et = game.startEt;
+    const when = et
+      ? `${et.weekday.slice(0, 3)}, ${et.dateLabel} ${et.timeLabel}`
+      : (game.start || "—");
     lines.push(`- ${when}: [${game.teamId}] ${label}`);
   }
   lines.push("");
