@@ -14,8 +14,10 @@ import {
   diffSchedule,
   formatDailyBrief,
   formatGeneratedAt,
+  formatStartEt,
   seasonPhaseFor,
   summarizeGame,
+  summarizeUfcEvent,
 } from "./daily-brief-lib.mjs";
 import { parseArgs, runDailyBrief, writeStateAtomic } from "./daily-brief-data.mjs";
 
@@ -291,6 +293,12 @@ test("first run with missing state initializes a clean baseline", () => {
   assert.ok(brief.state.teams.colts.schedule.some((g) => g.id === "tbd-colts"));
   assert.equal(brief.dayMode.isMonday, true);
   assert.equal(brief.dayMode.includeColtsMondayRecap, true);
+  assert.equal(brief.hasNewGameResults, false);
+  assert.equal(brief.hasInjuryChanges, false);
+  assert.equal(brief.hasScheduleChanges, false);
+  assert.equal(brief.teams.colts.recentGames[0].isNew, false);
+  assert.ok(brief.state.teams.colts.seenFinalGameIds.includes("g1"));
+  assert.deepEqual(brief.state.ufc.seenFinalGameIds, []);
 });
 
 test("builds teams.colts/pacers/reds with recentGames, nextGame, injuries, tbd", () => {
@@ -584,4 +592,335 @@ test("CLI --format markdown and missing-state first run", () => {
   assert.match(result.stdout, /Daily brief — Monday/);
   assert.match(result.stdout, /First run/);
   assert.equal(existsSync(join(dir, "missing-state.json")), false);
+});
+
+test("startEt labels every game and UFC event; TBD when timeValid is false", () => {
+  const valid = summarizeGame(game({
+    id: "kick",
+    start: "2027-01-03T18:00:00.000Z",
+    status: "scheduled",
+    timeValid: true,
+  }));
+  assert.equal(valid.startEt.weekday, "Sunday");
+  assert.equal(valid.startEt.dateLabel, "Jan 3, 2027");
+  assert.equal(valid.startEt.timeLabel, "1:00 PM ET");
+  assert.match(valid.startEt.iso, /2027-01-03T13:00:00-05:00/);
+
+  const tbd = summarizeGame(game({
+    id: "tbd",
+    start: "2027-01-10T05:00:00.000Z",
+    status: "scheduled",
+    timeValid: false,
+  }));
+  assert.equal(tbd.timeValid, false);
+  assert.equal(tbd.startEt.timeLabel, "TBD");
+  assert.equal(tbd.startEt.weekday, "Sunday");
+  assert.equal(formatStartEt("2027-01-10T05:00:00.000Z", false).timeLabel, "TBD");
+
+  const ufc = summarizeUfcEvent({
+    id: "ufc-tbd",
+    name: "UFC TBD Card",
+    start: "2027-02-01T01:00:00.000Z",
+    status: "scheduled",
+    timeValid: false,
+    fights: [],
+  });
+  assert.equal(ufc.startEt.timeLabel, "TBD");
+
+  const brief = buildDailyBrief({ snapshot: snapshot(), now: MONDAY });
+  assert.ok(brief.teams.colts.nextGame.startEt);
+  assert.equal(brief.teams.colts.tbdGames[0].startEt.timeLabel, "TBD");
+  assert.ok(brief.teams.colts.recentGames[0].startEt.timeLabel);
+  assert.ok(brief.ufc.nextEvent.startEt);
+  assert.ok(brief.mondayWeeklyGames.games.every((g) => g.startEt && g.startEt.iso));
+  assert.ok(brief.mondayWeeklyGames.games.every((g) => (
+    g.timeValid === false ? g.startEt.timeLabel === "TBD" : g.startEt.timeLabel !== "TBD"
+  )));
+});
+
+test("seenFinalGameIds dedupes finals with isNew and change flags", () => {
+  const first = buildDailyBrief({ snapshot: snapshot(), priorState: null, now: MONDAY });
+  assert.equal(first.teams.colts.recentGames[0].isNew, false);
+  assert.equal(first.hasNewGameResults, false);
+  assert.ok(first.state.teams.colts.seenFinalGameIds.includes("g1"));
+
+  // Same finals again: still not new.
+  const repeat = buildDailyBrief({
+    snapshot: snapshot(),
+    priorState: first.state,
+    now: MONDAY,
+  });
+  assert.equal(repeat.teams.colts.recentGames[0].isNew, false);
+  assert.equal(repeat.hasNewGameResults, false);
+  assert.equal(repeat.hasScheduleChanges, false);
+  assert.equal(repeat.hasInjuryChanges, false);
+
+  // Brand-new final inside the 36h window.
+  const freshFinal = game({
+    id: "brand-new-final",
+    start: "2026-12-28T02:00:00.000Z",
+    status: "final",
+    home: { abbr: "IND", name: "Indianapolis Colts", score: "27", winner: true },
+    away: { abbr: "HOU", name: "Houston Texans", score: "20", winner: false },
+  });
+  const withNew = snapshot({
+    teams: [
+      team("colts", {
+        schedule: [freshFinal, ...team("colts").schedule],
+        recent: [freshFinal, ...team("colts").recent],
+      }),
+      team("pacers"),
+      team("reds"),
+    ],
+  });
+  const second = buildDailyBrief({
+    snapshot: withNew,
+    priorState: first.state,
+    now: MONDAY,
+  });
+  const fresh = second.teams.colts.recentGames.find((g) => g.id === "brand-new-final");
+  assert.ok(fresh);
+  assert.equal(fresh.isNew, true);
+  assert.equal(second.hasNewGameResults, true);
+  assert.ok(second.state.teams.colts.seenFinalGameIds.includes("brand-new-final"));
+  assert.ok(second.state.teams.colts.seenFinalGameIds.includes("g1"));
+
+  // Injury + schedule change flags.
+  const mutated = snapshot({
+    teams: [
+      team("colts", {
+        availability: [
+          { name: "Justin Walley", position: "CB", status: "Questionable", reason: "Concussion" },
+        ],
+        schedule: [
+          game(),
+          game({
+            id: "next-colts",
+            start: "2027-01-03T21:25:00.000Z",
+            status: "scheduled",
+            home: { abbr: "CLE", name: "Cleveland Browns", score: null, winner: false },
+            away: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+            ours: "away",
+          }),
+        ],
+      }),
+      team("pacers"),
+      team("reds"),
+    ],
+  });
+  const flagged = buildDailyBrief({
+    snapshot: mutated,
+    priorState: first.state,
+    now: MONDAY,
+  });
+  assert.equal(flagged.hasInjuryChanges, true);
+  assert.equal(flagged.hasScheduleChanges, true);
+  assert.ok(flagged.scheduleChanges.every((change) => change.game?.startEt));
+});
+
+test("empty or missing injury feeds keep prior injuries", () => {
+  const first = buildDailyBrief({ snapshot: snapshot(), priorState: null, now: MONDAY });
+  assert.ok(first.state.teams.colts.injuries.length > 0);
+
+  const missing = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", { availability: undefined }),
+        team("pacers"),
+        team("reds"),
+      ].map((row, index) => {
+        if (index !== 0) return row;
+        const copy = { ...row };
+        delete copy.availability;
+        return copy;
+      }),
+    }),
+    priorState: first.state,
+    now: MONDAY,
+  });
+  assert.equal(missing.teams.colts.injuries.length, first.state.teams.colts.injuries.length);
+  assert.deepEqual(missing.teams.colts.injuryChanges, []);
+
+  const emptied = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", { availability: [] }),
+        team("pacers"),
+        team("reds"),
+      ],
+    }),
+    priorState: first.state,
+    now: MONDAY,
+  });
+  assert.equal(emptied.teams.colts.injuries.length, first.state.teams.colts.injuries.length);
+  assert.deepEqual(emptied.teams.colts.injuryChanges, []);
+  assert.ok(emptied.warnings.some((w) => /injury feed empty/i.test(w)));
+  assert.equal(emptied.state.teams.colts.injuries.length, first.state.teams.colts.injuries.length);
+});
+
+test("diffSchedule compares instants, status changes, and removals", () => {
+  const prior = [
+    summarizeGame(game({
+      id: "same-instant",
+      start: "2027-01-03T18:00Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "became-final",
+      start: "2027-01-03T21:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "postponed-same-start",
+      start: "2027-01-04T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+  ];
+  const currentTrackable = [
+    summarizeGame(game({
+      id: "same-instant",
+      start: "2027-01-03T18:00:00.000Z",
+      status: "scheduled",
+      timeValid: true,
+    })),
+    summarizeGame(game({
+      id: "postponed-same-start",
+      start: "2027-01-04T18:00:00.000Z",
+      status: "postponed",
+      timeValid: true,
+    })),
+  ];
+  const lookup = new Map([
+    ...currentTrackable.map((g) => [g.id, g]),
+    ["became-final", summarizeGame(game({
+      id: "became-final",
+      start: "2027-01-03T21:00:00.000Z",
+      status: "final",
+      timeValid: true,
+    }))],
+  ]);
+  const changes = diffSchedule(currentTrackable, prior, {
+    teamId: "colts",
+    timeZone: "America/Indianapolis",
+    currentLookup: lookup,
+  });
+  assert.equal(changes.some((c) => c.id === "same-instant"), false);
+  assert.equal(changes.find((c) => c.id === "postponed-same-start")?.type, "status_changed");
+  assert.equal(changes.find((c) => c.id === "became-final")?.type, "removed");
+});
+
+test("changesSummary includes injury updates alongside schedule changes", () => {
+  const first = buildDailyBrief({ snapshot: snapshot(), priorState: null, now: MONDAY });
+  const next = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", {
+          availability: [
+            { name: "Justin Walley", position: "CB", status: "Questionable", reason: "Concussion" },
+            { name: "Alec Pierce", position: "WR", status: "IR", reason: "Concussion" },
+          ],
+          schedule: [
+            game(),
+            game({
+              id: "next-colts",
+              start: "2027-01-03T21:25:00.000Z",
+              status: "scheduled",
+              home: { abbr: "CLE", name: "Cleveland Browns", score: null, winner: false },
+              away: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+              ours: "away",
+            }),
+            game({
+              id: "tbd-colts",
+              start: "2027-01-10T05:00:00.000Z",
+              status: "scheduled",
+              detail: "TBD",
+              timeValid: false,
+              home: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+              away: { abbr: "JAX", name: "Jacksonville Jaguars", score: null, winner: false },
+              ours: "home",
+            }),
+          ],
+        }),
+        team("pacers"),
+        team("reds"),
+      ],
+    }),
+    priorState: first.state,
+    now: MONDAY,
+  });
+  assert.match(next.changesSummary, /time change/i);
+  assert.match(next.changesSummary, /injury change/i);
+});
+
+test("Monday Colts recap uses 7-day window for Thursday/Saturday finals", () => {
+  // Thursday night ET final — outside 36h from Monday 1 PM ET, inside 7 days.
+  const thursdayFinal = game({
+    id: "colts-thursday",
+    start: "2026-12-25T01:20:00.000Z",
+    status: "final",
+    home: { abbr: "IND", name: "Indianapolis Colts", score: "17", winner: false },
+    away: { abbr: "SEA", name: "Seattle Seahawks", score: "24", winner: true },
+  });
+  // No finals inside 36h.
+  const snap = snapshot({
+    teams: [
+      team("colts", {
+        recent: [],
+        schedule: [
+          thursdayFinal,
+          game({
+            id: "next-colts",
+            start: "2027-01-03T18:00:00.000Z",
+            status: "scheduled",
+            home: { abbr: "CLE", name: "Cleveland Browns", score: null, winner: false },
+            away: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+            ours: "away",
+          }),
+        ],
+      }),
+      team("pacers"),
+      team("reds"),
+    ],
+  });
+
+  const brief = buildDailyBrief({ snapshot: snap, now: MONDAY });
+  assert.equal(brief.dayMode.includeColtsMondayRecap, true);
+  assert.equal(brief.teams.colts.recentGames.length, 0);
+  assert.equal(brief.teams.colts.lastCompletedGame.id, "colts-thursday");
+  assert.ok(brief.teams.colts.mondayRecapGames.some((g) => g.id === "colts-thursday"));
+  assert.ok(brief.teams.colts.lastCompletedGame.startEt);
+  assert.equal(
+    brief.warnings.some((w) => /no Colts final within 7 days/i.test(w)),
+    false,
+  );
+
+  // Empty 7-day window should warn.
+  const empty = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", {
+          recent: [],
+          schedule: [
+            game({
+              id: "next-colts",
+              start: "2027-01-03T18:00:00.000Z",
+              status: "scheduled",
+              home: { abbr: "CLE", name: "Cleveland Browns", score: null, winner: false },
+              away: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+              ours: "away",
+            }),
+          ],
+        }),
+        team("pacers"),
+        team("reds"),
+      ],
+    }),
+    now: MONDAY,
+  });
+  assert.equal(empty.teams.colts.lastCompletedGame, null);
+  assert.deepEqual(empty.teams.colts.mondayRecapGames, []);
+  assert.ok(empty.warnings.some((w) => /no Colts final within 7 days/i.test(w)));
 });

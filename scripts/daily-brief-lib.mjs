@@ -3,12 +3,13 @@
  * No network. Reads a Sports Hub snapshot shape and optional prior state.
  */
 
-import { TEAMS, easternYmd } from "../sports/js/normalize.js";
+import { TEAMS } from "../sports/js/normalize.js";
 
 export const DEFAULT_TZ = "America/Indianapolis";
 export const COLTS_MONDAY_RECAP_THROUGH = "2027-01-11";
 export const RECENT_GAME_MS = 36 * 60 * 60 * 1000;
 export const UFC_RECENT_MS = 48 * 60 * 60 * 1000;
+export const COLTS_RECAP_MS = 7 * 24 * 60 * 60 * 1000;
 
 const TEAM_IDS = TEAMS.map((team) => team.id);
 
@@ -111,6 +112,23 @@ export function formatGeneratedAt(now, timeZone = DEFAULT_TZ) {
   };
 }
 
+/**
+ * Pre-verified ET labels for a game/event start.
+ * timeLabel is "TBD" when timeValid === false.
+ */
+export function formatStartEt(start, timeValid = true, timeZone = DEFAULT_TZ) {
+  if (start == null || start === "") return null;
+  const date = asDate(start);
+  if (Number.isNaN(date.getTime())) return null;
+  const stamp = formatGeneratedAt(date, timeZone);
+  return {
+    iso: stamp.generatedAt,
+    weekday: stamp.weekday,
+    dateLabel: stamp.dateLabel,
+    timeLabel: timeValid === false ? "TBD" : stamp.timeLabel,
+  };
+}
+
 export function zonedYmd(isoOrDate, timeZone = DEFAULT_TZ) {
   if (isoOrDate == null || isoOrDate === "") return null;
   const date = asDate(isoOrDate);
@@ -170,14 +188,16 @@ function summarizeSide(side) {
   };
 }
 
-export function summarizeGame(game) {
+export function summarizeGame(game, timeZone = DEFAULT_TZ) {
   if (!game || typeof game !== "object") return null;
+  const timeValid = game.timeValid !== false;
   return {
     id: String(game.id ?? ""),
     start: game.start ?? null,
+    startEt: formatStartEt(game.start, timeValid, timeZone),
     status: game.status ?? null,
     detail: game.detail ?? null,
-    timeValid: game.timeValid !== false,
+    timeValid,
     venue: game.venue ?? null,
     broadcast: game.broadcast ?? null,
     ours: game.ours ?? null,
@@ -186,16 +206,18 @@ export function summarizeGame(game) {
   };
 }
 
-export function summarizeUfcEvent(event) {
+export function summarizeUfcEvent(event, timeZone = DEFAULT_TZ) {
   if (!event || typeof event !== "object") return null;
+  const timeValid = event.timeValid !== false;
   return {
     id: String(event.id ?? ""),
     name: event.name ?? null,
     shortName: event.shortName ?? null,
     start: event.start ?? null,
+    startEt: formatStartEt(event.start, timeValid, timeZone),
     status: event.status ?? null,
     detail: event.detail ?? null,
-    timeValid: event.timeValid !== false,
+    timeValid,
     venue: event.venue ?? null,
     broadcast: event.broadcast ?? null,
     fights: asArray(event.fights).length,
@@ -211,18 +233,33 @@ function withinPastMs(start, now, windowMs) {
   return age >= 0 && age <= windowMs;
 }
 
-function recentGames(schedule, now, windowMs = RECENT_GAME_MS) {
+function markIsNew(item, seenSet, firstRun) {
+  if (!item) return null;
+  const id = String(item.id ?? "");
+  const isNew = !firstRun && id !== "" && !seenSet.has(id);
+  return { ...item, isNew };
+}
+
+function recentGames(schedule, now, timeZone, windowMs = RECENT_GAME_MS) {
   return asArray(schedule)
     .filter((game) => game.status === "final" && withinPastMs(game.start, now, windowMs))
     .slice()
     .sort((a, b) => String(b.start).localeCompare(String(a.start)))
-    .map(summarizeGame);
+    .map((game) => summarizeGame(game, timeZone));
 }
 
-function tbdGames(schedule) {
+function finalsInWindow(schedule, now, timeZone, windowMs) {
+  return asArray(schedule)
+    .filter((game) => game.status === "final" && withinPastMs(game.start, now, windowMs))
+    .slice()
+    .sort((a, b) => String(b.start).localeCompare(String(a.start)))
+    .map((game) => summarizeGame(game, timeZone));
+}
+
+function tbdGames(schedule, timeZone) {
   return asArray(schedule)
     .filter((game) => (game.status === "scheduled" || game.status === "postponed") && game.timeValid === false)
-    .map(summarizeGame);
+    .map((game) => summarizeGame(game, timeZone));
 }
 
 function injuryKey(row) {
@@ -269,17 +306,43 @@ export function diffInjuries(current, prior) {
   return changes;
 }
 
-function trackableGames(schedule) {
-  return asArray(schedule)
-    .filter((game) => game.status === "scheduled" || game.status === "postponed")
-    .map(summarizeGame);
+function isTrackableStatus(status) {
+  return status === "scheduled" || status === "postponed";
 }
 
-export function diffSchedule(currentGames, priorGames, { teamId = null, kind = "game" } = {}) {
+function trackableGames(schedule, timeZone) {
+  return asArray(schedule)
+    .filter((game) => isTrackableStatus(game.status))
+    .map((game) => summarizeGame(game, timeZone));
+}
+
+function startMs(value) {
+  if (value == null || value === "") return null;
+  const ms = asDate(value).getTime();
+  return Number.isFinite(ms) ? ms : null;
+}
+
+function sameInstant(a, b) {
+  const left = startMs(a);
+  const right = startMs(b);
+  if (left == null || right == null) return String(a) === String(b);
+  return left === right;
+}
+
+export function diffSchedule(currentGames, priorGames, {
+  teamId = null,
+  kind = "game",
+  timeZone = DEFAULT_TZ,
+  currentLookup = null,
+} = {}) {
   if (!priorGames) return [];
   const curr = asArray(currentGames);
   const prev = asArray(priorGames);
   const prevById = new Map(prev.map((game) => [String(game.id), game]));
+  const currById = new Map(curr.map((game) => [String(game.id), game]));
+  const lookup = currentLookup instanceof Map
+    ? currentLookup
+    : new Map(curr.map((game) => [String(game.id), game]));
   const changes = [];
 
   for (const game of curr) {
@@ -300,30 +363,56 @@ export function diffSchedule(currentGames, priorGames, { teamId = null, kind = "
       changes.push({
         ...base,
         type: "tbd_resolved",
-        from: { start: old.start, timeValid: old.timeValid },
-        to: { start: game.start, timeValid: game.timeValid },
+        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
+        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
       });
       continue;
     }
-    const oldDay = easternYmd(old.start);
-    const newDay = easternYmd(game.start);
+    const oldDay = zonedYmd(old.start, timeZone);
+    const newDay = zonedYmd(game.start, timeZone);
     if (oldDay && newDay && oldDay !== newDay) {
       changes.push({
         ...base,
         type: "date_changed",
-        from: { start: old.start, timeValid: old.timeValid },
-        to: { start: game.start, timeValid: game.timeValid },
+        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
+        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
       });
       continue;
     }
-    if (String(old.start) !== String(game.start)) {
+    if (!sameInstant(old.start, game.start)) {
       changes.push({
         ...base,
         type: "time_changed",
-        from: { start: old.start, timeValid: old.timeValid },
-        to: { start: game.start, timeValid: game.timeValid },
+        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
+        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
+      });
+      continue;
+    }
+    if (old.status && game.status && old.status !== game.status) {
+      changes.push({
+        ...base,
+        type: "status_changed",
+        from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
+        to: { start: game.start, startEt: game.startEt ?? null, timeValid: game.timeValid, status: game.status },
       });
     }
+  }
+
+  for (const old of prev) {
+    const id = String(old.id);
+    if (currById.has(id)) continue;
+    const current = lookup.get(id) || null;
+    changes.push({
+      kind,
+      teamId,
+      id,
+      type: "removed",
+      game: current || old,
+      from: { start: old.start, startEt: old.startEt ?? null, timeValid: old.timeValid, status: old.status },
+      to: current
+        ? { start: current.start, startEt: current.startEt ?? null, timeValid: current.timeValid, status: current.status }
+        : null,
+    });
   }
   return changes;
 }
@@ -347,40 +436,103 @@ function priorTeamState(priorState, id) {
   return priorState?.teams?.[id] || null;
 }
 
-function buildTeamBrief(team, prior, now) {
+function unionSeen(priorIds, ...idLists) {
+  const set = new Set(asArray(priorIds).map(String));
+  for (const list of idLists) {
+    for (const id of asArray(list)) {
+      if (id) set.add(String(id));
+    }
+  }
+  return [...set].sort();
+}
+
+function resolveInjuries(team, prior, firstRun, warnings) {
+  const hasKey = team && Object.hasOwn(team, "availability");
+  const raw = hasKey ? team.availability : null;
+  const priorInjuries = asArray(prior?.injuries).map(summarizeInjury);
+
+  // Missing key, or empty feed after a prior non-empty list: keep prior (failed ESPN injury fetch).
+  if (!hasKey || raw == null) {
+    return { injuries: priorInjuries, injuryChanges: [], keptPrior: priorInjuries.length > 0 };
+  }
+  if (!Array.isArray(raw)) {
+    return { injuries: priorInjuries, injuryChanges: [], keptPrior: priorInjuries.length > 0 };
+  }
+  if (raw.length === 0 && priorInjuries.length > 0) {
+    if (warnings && team?.id) {
+      warnings.push(`${team.id}: injury feed empty; keeping prior injuries.`);
+    }
+    return { injuries: priorInjuries, injuryChanges: [], keptPrior: true };
+  }
+  const injuries = raw.map(summarizeInjury);
+  return {
+    injuries,
+    injuryChanges: firstRun ? [] : diffInjuries(injuries, prior?.injuries),
+    keptPrior: false,
+  };
+}
+
+function buildTeamBrief(team, prior, now, timeZone, {
+  firstRun,
+  includeMondayRecap = false,
+  warnings = null,
+} = {}) {
   if (!team) {
     return {
       record: null,
       seasonPhase: null,
       recentGames: [],
+      lastCompletedGame: null,
+      mondayRecapGames: includeMondayRecap ? [] : undefined,
       nextGame: null,
       injuries: [],
       injuryChanges: [],
       tbdGames: [],
+      _seenFinalGameIds: [],
     };
   }
-  const injuries = asArray(team.availability).map(summarizeInjury);
-  const firstRun = !prior;
-  return {
+  const priorSeen = new Set(asArray(prior?.seenFinalGameIds).map(String));
+  const { injuries, injuryChanges } = resolveInjuries(team, prior, firstRun, warnings);
+  const recent = recentGames(team.schedule, now, timeZone, RECENT_GAME_MS)
+    .map((game) => markIsNew(game, priorSeen, firstRun));
+  const recapWindow = finalsInWindow(team.schedule, now, timeZone, COLTS_RECAP_MS)
+    .map((game) => markIsNew(game, priorSeen, firstRun));
+  const lastCompletedGame = recapWindow[0] || null;
+  const next = summarizeGame(team.nextGame, timeZone);
+  const tbds = tbdGames(team.schedule, timeZone);
+  const reportedIds = [
+    ...recent.map((game) => game.id),
+    ...recapWindow.map((game) => game.id),
+  ];
+  const result = {
     record: team.record ?? null,
     seasonPhase: seasonPhaseFor(team.seasonState),
-    recentGames: recentGames(team.schedule, now),
-    nextGame: summarizeGame(team.nextGame),
+    recentGames: recent,
+    lastCompletedGame,
+    nextGame: next,
     injuries,
-    injuryChanges: firstRun ? [] : diffInjuries(injuries, prior?.injuries),
-    tbdGames: tbdGames(team.schedule),
+    injuryChanges,
+    tbdGames: tbds,
+    _seenFinalGameIds: unionSeen(prior?.seenFinalGameIds, reportedIds),
   };
+  if (includeMondayRecap) result.mondayRecapGames = recapWindow;
+  return result;
 }
 
-function buildUfcBrief(ufc, now) {
+function buildUfcBrief(ufc, prior, now, timeZone, firstRun) {
   const schedule = asArray(ufc?.schedule);
+  const priorSeen = new Set(asArray(prior?.seenFinalGameIds).map(String));
   const recent = schedule
     .filter((event) => event.status === "final" && withinPastMs(event.start, now, UFC_RECENT_MS))
     .slice()
     .sort((a, b) => String(b.start).localeCompare(String(a.start)));
+  const recentEvent = recent.length
+    ? markIsNew(summarizeUfcEvent(recent[0], timeZone), priorSeen, firstRun)
+    : null;
   return {
-    recentEvent: recent.length ? summarizeUfcEvent(recent[0]) : null,
-    nextEvent: summarizeUfcEvent(ufc?.nextEvent),
+    recentEvent,
+    nextEvent: summarizeUfcEvent(ufc?.nextEvent, timeZone),
+    _seenFinalGameIds: unionSeen(prior?.seenFinalGameIds, recentEvent ? [recentEvent.id] : []),
   };
 }
 
@@ -404,13 +556,13 @@ export function buildMondayWeeklyGames(snapshot, now, timeZone = DEFAULT_TZ) {
     for (const game of asArray(team?.schedule)) {
       if (!inYmdRange(game.start, monday, sunday, timeZone)) continue;
       if (game.status === "canceled") continue;
-      games.push({ teamId: id, ...summarizeGame(game) });
+      games.push({ teamId: id, ...summarizeGame(game, timeZone) });
     }
   }
   for (const event of asArray(snapshot?.ufc?.schedule)) {
     if (!inYmdRange(event.start, monday, sunday, timeZone)) continue;
     if (event.status === "canceled") continue;
-    games.push({ teamId: "ufc", ...summarizeUfcEvent(event) });
+    games.push({ teamId: "ufc", ...summarizeUfcEvent(event, timeZone) });
   }
   games.sort((a, b) => String(a.start).localeCompare(String(b.start)));
   return {
@@ -420,15 +572,18 @@ export function buildMondayWeeklyGames(snapshot, now, timeZone = DEFAULT_TZ) {
 }
 
 function summarizeChanges(scheduleChanges, teams) {
-  if (!scheduleChanges.length) {
-    const injuryCount = TEAM_IDS.reduce(
-      (sum, id) => sum + asArray(teams?.[id]?.injuryChanges).length,
-      0,
-    );
-    if (injuryCount === 0) return "No schedule or injury changes.";
-    return `${injuryCount} injury change${injuryCount === 1 ? "" : "s"}.`;
-  }
-  const counts = { tbd_resolved: 0, time_changed: 0, date_changed: 0, added: 0 };
+  const injuryCount = TEAM_IDS.reduce(
+    (sum, id) => sum + asArray(teams?.[id]?.injuryChanges).length,
+    0,
+  );
+  const counts = {
+    tbd_resolved: 0,
+    time_changed: 0,
+    date_changed: 0,
+    added: 0,
+    status_changed: 0,
+    removed: 0,
+  };
   for (const change of scheduleChanges) {
     if (Object.hasOwn(counts, change.type)) counts[change.type] += 1;
   }
@@ -437,7 +592,11 @@ function summarizeChanges(scheduleChanges, teams) {
   if (counts.tbd_resolved) bits.push(`${counts.tbd_resolved} TBD resolved`);
   if (counts.time_changed) bits.push(`${counts.time_changed} time change${counts.time_changed === 1 ? "" : "s"}`);
   if (counts.date_changed) bits.push(`${counts.date_changed} date change${counts.date_changed === 1 ? "" : "s"}`);
-  return bits.join("; ") || "Schedule changes detected.";
+  if (counts.status_changed) bits.push(`${counts.status_changed} status change${counts.status_changed === 1 ? "" : "s"}`);
+  if (counts.removed) bits.push(`${counts.removed} removed`);
+  if (injuryCount) bits.push(`${injuryCount} injury change${injuryCount === 1 ? "" : "s"}`);
+  if (!bits.length) return "No schedule or injury changes.";
+  return bits.join("; ");
 }
 
 function collectWarnings(snapshot, teams, dayMode) {
@@ -450,22 +609,41 @@ function collectWarnings(snapshot, teams, dayMode) {
     const tbd = asArray(teams?.[id]?.tbdGames);
     if (tbd.length) warnings.push(`${id}: ${tbd.length} TBD kickoff${tbd.length === 1 ? "" : "s"}.`);
   }
-  if (dayMode.includeColtsMondayRecap && !asArray(teams?.colts?.recentGames).length) {
-    warnings.push("Monday Colts recap enabled but no Colts final within 36h.");
+  if (dayMode.includeColtsMondayRecap) {
+    const recap = asArray(teams?.colts?.mondayRecapGames);
+    const last = teams?.colts?.lastCompletedGame;
+    if (!recap.length && !last) {
+      warnings.push("Monday Colts recap enabled but no Colts final within 7 days.");
+    }
   }
   return warnings;
+}
+
+function stripInternal(teamBrief) {
+  const { _seenFinalGameIds, ...publicTeam } = teamBrief;
+  void _seenFinalGameIds;
+  return publicTeam;
 }
 
 /**
  * Build the next state blob to persist (for --write-state).
  */
-export function buildBriefState(snapshot, { generatedAt } = {}) {
+export function buildBriefState(snapshot, {
+  generatedAt,
+  timeZone = DEFAULT_TZ,
+  teamSeen = {},
+  ufcSeen = [],
+  teamInjuries = null,
+} = {}) {
   const teams = {};
   for (const id of TEAM_IDS) {
     const team = findTeam(snapshot, id);
     teams[id] = {
-      injuries: asArray(team?.availability).map(summarizeInjury),
-      schedule: trackableGames(team?.schedule),
+      injuries: teamInjuries
+        ? asArray(teamInjuries[id])
+        : asArray(team?.availability).map(summarizeInjury),
+      schedule: trackableGames(team?.schedule, timeZone),
+      seenFinalGameIds: asArray(teamSeen[id]),
     };
   }
   return {
@@ -475,9 +653,20 @@ export function buildBriefState(snapshot, { generatedAt } = {}) {
     ufc: {
       schedule: asArray(snapshot?.ufc?.schedule)
         .filter((event) => event.status === "scheduled" || event.status === "postponed")
-        .map(summarizeUfcEvent),
+        .map((event) => summarizeUfcEvent(event, timeZone)),
+      seenFinalGameIds: asArray(ufcSeen),
     },
   };
+}
+
+function hasNewResults(teams, ufc) {
+  for (const id of TEAM_IDS) {
+    if (asArray(teams?.[id]?.recentGames).some((game) => game.isNew)) return true;
+    if (teams?.[id]?.lastCompletedGame?.isNew) return true;
+    if (asArray(teams?.[id]?.mondayRecapGames).some((game) => game.isNew)) return true;
+  }
+  if (ufc?.recentEvent?.isNew) return true;
+  return false;
 }
 
 /**
@@ -496,42 +685,80 @@ export function buildDailyBrief({
   if (Number.isNaN(when.getTime())) throw new Error("invalid now");
 
   const stamp = formatGeneratedAt(when, timeZone);
-  const teams = {};
-  for (const id of TEAM_IDS) {
-    teams[id] = buildTeamBrief(findTeam(snapshot, id), priorTeamState(priorState, id), when);
-  }
+  const firstRun = priorState == null;
+  const earlyWarnings = [];
 
+  // Season phase for dayMode needs a quick pass on Colts first.
+  const coltsPhase = seasonPhaseFor(findTeam(snapshot, "colts")?.seasonState);
   const dayMode = computeDayMode(when, {
-    coltsSeasonPhase: teams.colts.seasonPhase,
+    coltsSeasonPhase: coltsPhase,
     timeZone,
   });
 
+  const teamsRaw = {};
+  for (const id of TEAM_IDS) {
+    teamsRaw[id] = buildTeamBrief(
+      findTeam(snapshot, id),
+      priorTeamState(priorState, id),
+      when,
+      timeZone,
+      {
+        firstRun,
+        includeMondayRecap: id === "colts" && dayMode.includeColtsMondayRecap,
+        warnings: earlyWarnings,
+      },
+    );
+  }
+
+  const ufcRaw = buildUfcBrief(snapshot.ufc, priorState?.ufc, when, timeZone, firstRun);
+
   const scheduleChanges = [];
-  const firstRun = priorState == null;
   if (!firstRun) {
     for (const id of TEAM_IDS) {
       const team = findTeam(snapshot, id);
+      const lookup = new Map(
+        asArray(team?.schedule).map((game) => [String(game.id), summarizeGame(game, timeZone)]),
+      );
       scheduleChanges.push(
         ...diffSchedule(
-          trackableGames(team?.schedule),
+          trackableGames(team?.schedule, timeZone),
           priorTeamState(priorState, id)?.schedule,
-          { teamId: id, kind: "game" },
+          { teamId: id, kind: "game", timeZone, currentLookup: lookup },
         ),
       );
     }
+    const ufcLookup = new Map(
+      asArray(snapshot?.ufc?.schedule).map((event) => [String(event.id), summarizeUfcEvent(event, timeZone)]),
+    );
     scheduleChanges.push(
       ...diffSchedule(
         asArray(snapshot?.ufc?.schedule)
-          .filter((event) => event.status === "scheduled" || event.status === "postponed")
-          .map(summarizeUfcEvent),
+          .filter((event) => isTrackableStatus(event.status))
+          .map((event) => summarizeUfcEvent(event, timeZone)),
         priorState?.ufc?.schedule,
-        { teamId: "ufc", kind: "ufc" },
+        { teamId: "ufc", kind: "ufc", timeZone, currentLookup: ufcLookup },
       ),
     );
   }
 
+  const teams = {};
+  const teamSeen = {};
+  for (const id of TEAM_IDS) {
+    teamSeen[id] = teamsRaw[id]._seenFinalGameIds;
+    teams[id] = stripInternal(teamsRaw[id]);
+  }
+
+  const hasInjuryChanges = TEAM_IDS.some((id) => asArray(teams[id].injuryChanges).length > 0);
+  const hasScheduleChanges = scheduleChanges.length > 0;
+  const hasNewGameResults = hasNewResults(teams, ufcRaw);
+
   const mondayWeeklyGames = buildMondayWeeklyGames(snapshot, when, timeZone);
-  const brief = {
+  const ufc = {
+    recentEvent: ufcRaw.recentEvent,
+    nextEvent: ufcRaw.nextEvent,
+  };
+
+  return {
     generatedAt: stamp.generatedAt,
     weekday: stamp.weekday,
     dateLabel: stamp.dateLabel,
@@ -539,16 +766,24 @@ export function buildDailyBrief({
     timezone: timeZone,
     dayMode,
     teams,
-    ufc: buildUfcBrief(snapshot.ufc, when),
+    ufc,
     mondayWeeklyGames,
     scheduleChanges: firstRun ? [] : scheduleChanges,
+    hasNewGameResults,
+    hasInjuryChanges,
+    hasScheduleChanges,
     changesSummary: firstRun
       ? "First run: baseline state initialized."
       : summarizeChanges(scheduleChanges, teams),
-    warnings: collectWarnings(snapshot, teams, dayMode),
-    state: buildBriefState(snapshot, { generatedAt: stamp.generatedAt }),
+    warnings: [...earlyWarnings, ...collectWarnings(snapshot, teams, dayMode)],
+    state: buildBriefState(snapshot, {
+      generatedAt: stamp.generatedAt,
+      timeZone,
+      teamSeen,
+      ufcSeen: ufcRaw._seenFinalGameIds,
+      teamInjuries: Object.fromEntries(TEAM_IDS.map((id) => [id, teams[id].injuries])),
+    }),
   };
-  return brief;
 }
 
 export function formatDailyBrief(brief, format = "json") {
@@ -569,13 +804,27 @@ export function formatDailyBrief(brief, format = "json") {
   lines.push(`- Tuesday: ${brief.dayMode.isTuesday}`);
   lines.push(`- Colts Monday recap: ${brief.dayMode.includeColtsMondayRecap}`);
   lines.push("");
+  lines.push("## Change flags");
+  lines.push(`- New game results: ${brief.hasNewGameResults}`);
+  lines.push(`- Injury changes: ${brief.hasInjuryChanges}`);
+  lines.push(`- Schedule changes: ${brief.hasScheduleChanges}`);
+  lines.push("");
   for (const id of TEAM_IDS) {
     const team = brief.teams[id];
     lines.push(`## ${id}`);
     lines.push(`- Record: ${team.record ?? "—"}`);
     lines.push(`- Season phase: ${team.seasonPhase ?? "—"}`);
-    lines.push(`- Next: ${team.nextGame ? `${team.nextGame.away?.abbr} @ ${team.nextGame.home?.abbr} (${team.nextGame.start})` : "—"}`);
+    const nextLabel = team.nextGame
+      ? `${team.nextGame.away?.abbr} @ ${team.nextGame.home?.abbr} (${team.nextGame.startEt?.timeLabel ?? team.nextGame.start})`
+      : "—";
+    lines.push(`- Next: ${nextLabel}`);
     lines.push(`- Recent (36h): ${team.recentGames.length}`);
+    if (team.lastCompletedGame) {
+      lines.push(`- Last completed (7d): ${team.lastCompletedGame.id} (${team.lastCompletedGame.startEt?.dateLabel ?? ""})`);
+    }
+    if (team.mondayRecapGames) {
+      lines.push(`- Monday recap games: ${team.mondayRecapGames.length}`);
+    }
     lines.push(`- TBD games: ${team.tbdGames.length}`);
     lines.push(`- Injury changes: ${team.injuryChanges.length}`);
     lines.push("");
@@ -589,7 +838,10 @@ export function formatDailyBrief(brief, format = "json") {
   for (const game of brief.mondayWeeklyGames.games) {
     const label = game.name
       || `${game.away?.abbr ?? "?"} @ ${game.home?.abbr ?? "?"}`;
-    lines.push(`- ${game.start}: [${game.teamId}] ${label}`);
+    const when = game.startEt?.timeLabel === "TBD"
+      ? `${game.startEt.dateLabel} TBD`
+      : (game.startEt?.timeLabel || game.start);
+    lines.push(`- ${when}: [${game.teamId}] ${label}`);
   }
   lines.push("");
   lines.push("## Changes");
