@@ -646,8 +646,7 @@ function collectWarnings(snapshot, teams, dayMode) {
   }
   if (dayMode.includeColtsMondayRecap) {
     const recap = asArray(teams?.colts?.mondayRecapGames);
-    const last = teams?.colts?.lastCompletedGame;
-    if (!recap.length && !last) {
+    if (!recap.length) {
       warnings.push("Monday Colts recap enabled but no Colts final in the prior Mon–Sun ET week.");
     }
   }

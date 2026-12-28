@@ -1066,3 +1066,40 @@ test("Monday Colts recap uses prior ET week for Thursday/Saturday finals", () =>
   assert.deepEqual(empty.teams.colts.mondayRecapGames, []);
   assert.ok(empty.warnings.some((w) => /no Colts final in the prior Mon–Sun ET week/i.test(w)));
 });
+
+test("Monday recap warning fires when only a current-Monday final exists", () => {
+  const mondayFinal = game({
+    id: "colts-monday",
+    start: "2026-12-28T21:15:00.000Z",
+    status: "final",
+    home: { abbr: "IND", name: "Indianapolis Colts", score: "24", winner: true },
+    away: { abbr: "HOU", name: "Houston Texans", score: "17", winner: false },
+  });
+  const brief = buildDailyBrief({
+    snapshot: snapshot({
+      teams: [
+        team("colts", {
+          recent: [mondayFinal],
+          schedule: [
+            mondayFinal,
+            game({
+              id: "next-colts",
+              start: "2027-01-03T18:00:00.000Z",
+              status: "scheduled",
+              home: { abbr: "CLE", name: "Cleveland Browns", score: null, winner: false },
+              away: { abbr: "IND", name: "Indianapolis Colts", score: null, winner: false },
+              ours: "away",
+            }),
+          ],
+        }),
+        team("pacers"),
+        team("reds"),
+      ],
+    }),
+    now: "2026-12-29T02:00:00.000Z",
+  });
+  assert.equal(brief.dayMode.includeColtsMondayRecap, true);
+  assert.equal(brief.teams.colts.lastCompletedGame.id, "colts-monday");
+  assert.deepEqual(brief.teams.colts.mondayRecapGames, []);
+  assert.ok(brief.warnings.some((w) => /no Colts final in the prior Mon–Sun ET week/i.test(w)));
+});
