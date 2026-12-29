@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T21:28:11.141Z",
+  "updatedAt": "2026-12-29T18:46:58.115Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -86,12 +86,6 @@
       "seasonState": "Regular season",
       "availability": [
         {
-          "name": "Justin Walley",
-          "position": "CB",
-          "status": "Out",
-          "reason": "Concussion"
-        },
-        {
           "name": "Alec Pierce",
           "position": "WR",
           "status": "IR",
@@ -114,6 +108,12 @@
           "position": "OT",
           "status": "Questionable",
           "reason": "Hip"
+        },
+        {
+          "name": "Justin Walley",
+          "position": "CB",
+          "status": "Questionable",
+          "reason": "Concussion"
         },
         {
           "name": "Daniel Jones",
@@ -893,11 +893,11 @@
           "name": "Cavaliers",
           "fullName": "Cleveland Cavaliers",
           "wins": 15,
-          "losses": 17,
+          "losses": 18,
           "ties": null,
-          "pct": ".469",
-          "streak": "W4",
-          "diff": "-28",
+          "pct": ".455",
+          "streak": "L1",
+          "diff": "-42",
           "seed": "8",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
           "ours": false
@@ -939,16 +939,10 @@
           "reason": "Hamstring"
         },
         {
-          "name": "Aaron Nesmith",
-          "position": "G",
+          "name": "Jarace Walker",
+          "position": "F",
           "status": "Day-to-day",
-          "reason": "Ankle"
-        },
-        {
-          "name": "Johnny Furphy",
-          "position": "G",
-          "status": "Day-to-day",
-          "reason": "Knee"
+          "reason": "Illness"
         },
         {
           "name": "Pascal Siakam",
@@ -981,9 +975,9 @@
         "status": "scheduled",
         "detail": "12/29 - 7:00 PM EST",
         "timeValid": true,
-        "phase": null,
+        "phase": "Pregame",
         "venue": "Gainbridge Fieldhouse",
-        "broadcast": "NBA League Pass",
+        "broadcast": "NBA League Pass, ClipperVision",
         "neutralSite": false,
         "home": {
           "id": "11",
@@ -992,7 +986,7 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
         },
         "away": {
           "id": "12",
@@ -1001,7 +995,7 @@
           "shortName": "Clippers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
         },
         "ours": "home"
       },
@@ -2124,9 +2118,9 @@
           "status": "scheduled",
           "detail": "12/29 - 7:00 PM EST",
           "timeValid": true,
-          "phase": null,
+          "phase": "Pregame",
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "NBA League Pass",
+          "broadcast": "NBA League Pass, ClipperVision",
           "neutralSite": false,
           "home": {
             "id": "11",
@@ -2135,7 +2129,7 @@
             "shortName": "Pacers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
           },
           "away": {
             "id": "12",
@@ -2144,7 +2138,7 @@
             "shortName": "Clippers",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
           },
           "ours": "home"
         },
@@ -13465,7 +13459,7 @@
             "id": "401931631",
             "weightClass": "Flyweight",
             "status": "scheduled",
-            "detail": "1/30 - 9:00 PM EST",
+            "detail": "1/30 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13492,7 +13486,7 @@
             "id": "401930620",
             "weightClass": "Welterweight",
             "status": "scheduled",
-            "detail": "1/30 - 9:00 PM EST",
+            "detail": "1/30 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13519,7 +13513,7 @@
             "id": "401936458",
             "weightClass": "Heavyweight",
             "status": "scheduled",
-            "detail": "1/30 - 9:00 PM EST",
+            "detail": "1/30 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13546,7 +13540,7 @@
             "id": "401930621",
             "weightClass": "Lightweight",
             "status": "scheduled",
-            "detail": "1/30 - 9:00 PM EST",
+            "detail": "1/30 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13573,7 +13567,7 @@
             "id": "401936293",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "1/30 - 9:00 PM EST",
+            "detail": "1/30 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13600,7 +13594,7 @@
             "id": "401930623",
             "weightClass": "Bantamweight",
             "status": "scheduled",
-            "detail": "1/30 - 7:00 PM EST",
+            "detail": "1/30 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13627,7 +13621,7 @@
             "id": "401936141",
             "weightClass": "Welterweight",
             "status": "scheduled",
-            "detail": "1/30 - 7:00 PM EST",
+            "detail": "1/30 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13651,37 +13645,10 @@
             ]
           },
           {
-            "id": "401936459",
-            "weightClass": "Heavyweight",
-            "status": "scheduled",
-            "detail": "1/30 - 7:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
-            "fighters": [
-              {
-                "name": "Tanner Boser",
-                "record": "23-11-1",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
-                "country": "Canada"
-              },
-              {
-                "name": "José Montanha",
-                "record": "7-1-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
-                "country": "Brazil"
-              }
-            ]
-          },
-          {
             "id": "401936460",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "1/30 - 7:00 PM EST",
+            "detail": "1/30 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13701,6 +13668,33 @@
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/ser.png",
                 "country": "Serbia"
+              }
+            ]
+          },
+          {
+            "id": "401936459",
+            "weightClass": "Heavyweight",
+            "status": "scheduled",
+            "detail": "1/30 - 4:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Tanner Boser",
+                "record": "23-11-1",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/can.png",
+                "country": "Canada"
+              },
+              {
+                "name": "José Montanha",
+                "record": "7-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/bra.png",
+                "country": "Brazil"
               }
             ]
           }
@@ -14330,7 +14324,7 @@
         "id": "600062902",
         "name": "UFC 337: Strickland vs. Imavov 2",
         "shortName": "UFC 337",
-        "start": "2027-02-20T22:00Z",
+        "start": "2027-02-20T21:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -14341,7 +14335,7 @@
             "id": "401934441",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/20 - 9:00 PM EST",
+            "detail": "2/20 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14368,7 +14362,7 @@
             "id": "401942241",
             "weightClass": "Welterweight",
             "status": "scheduled",
-            "detail": "2/20 - 9:00 PM EST",
+            "detail": "2/20 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14395,7 +14389,7 @@
             "id": "401944367",
             "weightClass": "Bantamweight",
             "status": "scheduled",
-            "detail": "2/20 - 9:00 PM EST",
+            "detail": "2/20 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14422,7 +14416,7 @@
             "id": "401945369",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/20 - 9:00 PM EST",
+            "detail": "2/20 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14446,42 +14440,15 @@
             ]
           },
           {
-            "id": "401934442",
-            "weightClass": "W Flyweight",
+            "id": "401945370",
+            "weightClass": "Heavyweight",
             "status": "scheduled",
-            "detail": "2/20 - 7:00 PM EST",
+            "detail": "2/20 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
             "mainEvent": false,
             "card": "main",
-            "fighters": [
-              {
-                "name": "Maycee Barber",
-                "record": "15-3-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              },
-              {
-                "name": "Carli Judice",
-                "record": "7-2-0",
-                "winner": false,
-                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
-                "country": "USA"
-              }
-            ]
-          },
-          {
-            "id": "401945370",
-            "weightClass": "Heavyweight",
-            "status": "scheduled",
-            "detail": "2/20 - 9:00 PM EST",
-            "method": null,
-            "finish": null,
-            "note": null,
-            "mainEvent": false,
-            "card": "prelim",
             "fighters": [
               {
                 "name": "Anthony Wint",
@@ -14500,10 +14467,10 @@
             ]
           },
           {
-            "id": "401934443",
-            "weightClass": "Lightweight",
+            "id": "401934442",
+            "weightClass": "W Flyweight",
             "status": "scheduled",
-            "detail": "2/20 - 5:00 PM EST",
+            "detail": "2/20 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14511,15 +14478,15 @@
             "card": "prelim",
             "fighters": [
               {
-                "name": "Billy Quarantillo",
-                "record": "18-8-0",
+                "name": "Maycee Barber",
+                "record": "15-3-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "country": "USA"
               },
               {
-                "name": "Adam Livingston",
-                "record": "8-1-0",
+                "name": "Carli Judice",
+                "record": "7-2-0",
                 "winner": false,
                 "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
                 "country": "USA"
@@ -14530,7 +14497,7 @@
             "id": "401945371",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/20 - 7:00 PM EST",
+            "detail": "2/20 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14557,7 +14524,7 @@
             "id": "401945372",
             "weightClass": "W Strawweight",
             "status": "scheduled",
-            "detail": "2/20 - 7:00 PM EST",
+            "detail": "2/20 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14584,7 +14551,7 @@
             "id": "401945373",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/20 - 7:00 PM EST",
+            "detail": "2/20 - 6:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14608,10 +14575,37 @@
             ]
           },
           {
+            "id": "401934443",
+            "weightClass": "Lightweight",
+            "status": "scheduled",
+            "detail": "2/20 - 4:00 PM EST",
+            "method": null,
+            "finish": null,
+            "note": null,
+            "mainEvent": false,
+            "card": "prelim",
+            "fighters": [
+              {
+                "name": "Billy Quarantillo",
+                "record": "18-8-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              },
+              {
+                "name": "Adam Livingston",
+                "record": "8-1-0",
+                "winner": false,
+                "flag": "https://a.espncdn.com/i/teamlogos/countries/500/usa.png",
+                "country": "USA"
+              }
+            ]
+          },
+          {
             "id": "401945394",
             "weightClass": "Lightweight",
             "status": "scheduled",
-            "detail": "2/20 - 5:00 PM EST",
+            "detail": "2/20 - 4:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
