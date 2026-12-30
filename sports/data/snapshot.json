@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T18:46:58.115Z",
+  "updatedAt": "2026-12-30T23:22:25.527Z",
   "timezone": "America/New_York",
   "source": {
     "name": "ESPN public scoreboard",
@@ -92,6 +92,12 @@
           "reason": "Heel"
         },
         {
+          "name": "Bernhard Raimann",
+          "position": "OT",
+          "status": "IR",
+          "reason": "Hip - Labrum"
+        },
+        {
           "name": "CJ Allen",
           "position": "LB",
           "status": "IR",
@@ -104,16 +110,22 @@
           "reason": "Calf"
         },
         {
-          "name": "Bernhard Raimann",
-          "position": "OT",
+          "name": "Jaylahn Tuimoloau",
+          "position": "DE",
           "status": "Questionable",
-          "reason": "Hip"
+          "reason": "Illness"
         },
         {
           "name": "Justin Walley",
           "position": "CB",
           "status": "Questionable",
           "reason": "Concussion"
+        },
+        {
+          "name": "Tanor Bortolini",
+          "position": "C",
+          "status": "Questionable",
+          "reason": "Ankle"
         },
         {
           "name": "Daniel Jones",
@@ -151,7 +163,7 @@
           "shortName": "Browns",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
         },
         "away": {
           "id": "11",
@@ -160,7 +172,7 @@
           "shortName": "Colts",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
         },
         "ours": "away"
       },
@@ -182,7 +194,7 @@
             "shortName": "Colts",
             "score": "23",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
           },
           "away": {
             "id": "4",
@@ -191,7 +203,7 @@
             "shortName": "Bengals",
             "score": "41",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
           },
           "ours": "home"
         },
@@ -754,7 +766,7 @@
             "shortName": "Colts",
             "score": "23",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
           },
           "away": {
             "id": "4",
@@ -763,7 +775,7 @@
             "shortName": "Bengals",
             "score": "41",
             "winner": true,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png"
           },
           "ours": "home"
         },
@@ -784,7 +796,7 @@
             "shortName": "Browns",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png"
           },
           "away": {
             "id": "11",
@@ -793,7 +805,7 @@
             "shortName": "Colts",
             "score": null,
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png"
           },
           "ours": "away"
         },
@@ -837,11 +849,11 @@
       "abbr": "IND",
       "espnTeamId": "11",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-      "record": "14-18",
-      "wins": 14,
+      "record": "15-18",
+      "wins": 15,
       "losses": 18,
       "ties": 0,
-      "streak": "L1",
+      "streak": "W1",
       "seed": "9",
       "standingName": "Central",
       "conference": "Eastern Conference",
@@ -851,11 +863,11 @@
           "name": "Bucks",
           "fullName": "Milwaukee Bucks",
           "wins": 5,
-          "losses": 28,
+          "losses": 29,
           "ties": null,
-          "pct": ".152",
-          "streak": "L10",
-          "diff": "-363",
+          "pct": ".147",
+          "streak": "L11",
+          "diff": "-375",
           "seed": "15",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
           "ours": false
@@ -865,28 +877,14 @@
           "name": "Bulls",
           "fullName": "Chicago Bulls",
           "wins": 13,
-          "losses": 18,
+          "losses": 19,
           "ties": null,
-          "pct": ".419",
-          "streak": "L1",
-          "diff": "-99",
-          "seed": "10",
+          "pct": ".406",
+          "streak": "L2",
+          "diff": "-100",
+          "seed": "12",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
           "ours": false
-        },
-        {
-          "abbr": "IND",
-          "name": "Pacers",
-          "fullName": "Indiana Pacers",
-          "wins": 14,
-          "losses": 18,
-          "ties": null,
-          "pct": ".438",
-          "streak": "L1",
-          "diff": "+13",
-          "seed": "9",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
-          "ours": true
         },
         {
           "abbr": "CLE",
@@ -903,6 +901,20 @@
           "ours": false
         },
         {
+          "abbr": "IND",
+          "name": "Pacers",
+          "fullName": "Indiana Pacers",
+          "wins": 15,
+          "losses": 18,
+          "ties": null,
+          "pct": ".455",
+          "streak": "W1",
+          "diff": "+15",
+          "seed": "9",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+          "ours": true
+        },
+        {
           "abbr": "DET",
           "name": "Pistons",
           "fullName": "Detroit Pistons",
@@ -912,7 +924,7 @@
           "pct": ".594",
           "streak": "W2",
           "diff": "+104",
-          "seed": "4",
+          "seed": "5",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
           "ours": false
         }
@@ -939,18 +951,6 @@
           "reason": "Hamstring"
         },
         {
-          "name": "Jarace Walker",
-          "position": "F",
-          "status": "Day-to-day",
-          "reason": "Illness"
-        },
-        {
-          "name": "Pascal Siakam",
-          "position": "F",
-          "status": "Day-to-day",
-          "reason": "Personal"
-        },
-        {
           "name": "Andrew Nembhard",
           "position": "G",
           "status": "Active",
@@ -963,6 +963,12 @@
           "reason": null
         },
         {
+          "name": "Pascal Siakam",
+          "position": "F",
+          "status": "Active",
+          "reason": null
+        },
+        {
           "name": "T.J. McConnell",
           "position": "G",
           "status": "Active",
@@ -970,14 +976,14 @@
         }
       ],
       "nextGame": {
-        "id": "401910213",
-        "start": "2026-12-30T00:00Z",
+        "id": "401910229",
+        "start": "2026-12-31T20:00Z",
         "status": "scheduled",
-        "detail": "12/29 - 7:00 PM EST",
+        "detail": "12/31 - 3:00 PM EST",
         "timeValid": true,
-        "phase": "Pregame",
+        "phase": null,
         "venue": "Gainbridge Fieldhouse",
-        "broadcast": "NBA League Pass, ClipperVision",
+        "broadcast": "NBA League Pass",
         "neutralSite": false,
         "home": {
           "id": "11",
@@ -986,20 +992,50 @@
           "shortName": "Pacers",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
         },
         "away": {
-          "id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers",
-          "shortName": "Clippers",
+          "id": "19",
+          "abbr": "ORL",
+          "name": "Orlando Magic",
+          "shortName": "Magic",
           "score": null,
           "winner": false,
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png"
         },
         "ours": "home"
       },
       "recent": [
+        {
+          "id": "401910213",
+          "start": "2026-12-30T00:00Z",
+          "status": "final",
+          "detail": "Final",
+          "timeValid": true,
+          "phase": null,
+          "venue": "Gainbridge Fieldhouse",
+          "broadcast": "NBA League Pass",
+          "neutralSite": false,
+          "home": {
+            "id": "11",
+            "abbr": "IND",
+            "name": "Indiana Pacers",
+            "shortName": "Pacers",
+            "score": "120",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
+          },
+          "away": {
+            "id": "12",
+            "abbr": "LAC",
+            "name": "LA Clippers",
+            "shortName": "Clippers",
+            "score": "118",
+            "winner": false,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
+          },
+          "ours": "home"
+        },
         {
           "id": "401910203",
           "start": "2026-12-28T01:00Z",
@@ -1116,36 +1152,6 @@
             "shortName": "Pacers",
             "score": "108",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
-          },
-          "ours": "away"
-        },
-        {
-          "id": "401910158",
-          "start": "2026-12-21T03:00Z",
-          "status": "final",
-          "detail": "Final",
-          "timeValid": true,
-          "phase": null,
-          "venue": "Intuit Dome",
-          "broadcast": "NBA League Pass",
-          "neutralSite": false,
-          "home": {
-            "id": "12",
-            "abbr": "LAC",
-            "name": "LA Clippers",
-            "shortName": "Clippers",
-            "score": "124",
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
-          },
-          "away": {
-            "id": "11",
-            "abbr": "IND",
-            "name": "Indiana Pacers",
-            "shortName": "Pacers",
-            "score": "132",
-            "winner": true,
             "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "ours": "away"
@@ -2115,30 +2121,30 @@
         {
           "id": "401910213",
           "start": "2026-12-30T00:00Z",
-          "status": "scheduled",
-          "detail": "12/29 - 7:00 PM EST",
+          "status": "final",
+          "detail": "Final",
           "timeValid": true,
-          "phase": "Pregame",
+          "phase": null,
           "venue": "Gainbridge Fieldhouse",
-          "broadcast": "NBA League Pass, ClipperVision",
+          "broadcast": "NBA League Pass",
           "neutralSite": false,
           "home": {
             "id": "11",
             "abbr": "IND",
             "name": "Indiana Pacers",
             "shortName": "Pacers",
-            "score": null,
-            "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
+            "score": "120",
+            "winner": true,
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png"
           },
           "away": {
             "id": "12",
             "abbr": "LAC",
             "name": "LA Clippers",
             "shortName": "Clippers",
-            "score": null,
+            "score": "118",
             "winner": false,
-            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
+            "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png"
           },
           "ours": "home"
         },
@@ -13704,7 +13710,7 @@
         "id": "600062420",
         "name": "UFC Fight Night: Salkilld vs. Saint Denis",
         "shortName": "UFC Fight Night",
-        "start": "2027-02-06T19:00Z",
+        "start": "2027-02-06T22:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -13715,7 +13721,7 @@
             "id": "401932036",
             "weightClass": "Lightweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13742,7 +13748,7 @@
             "id": "401932975",
             "weightClass": "Light Heavyweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13769,7 +13775,7 @@
             "id": "401933123",
             "weightClass": "Featherweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13796,7 +13802,7 @@
             "id": "401933122",
             "weightClass": "Featherweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13823,7 +13829,7 @@
             "id": "401934077",
             "weightClass": "Featherweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13850,7 +13856,7 @@
             "id": "401934078",
             "weightClass": "Bantamweight",
             "status": "scheduled",
-            "detail": "2/6 - 5:00 PM EST",
+            "detail": "2/6 - 8:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13877,7 +13883,7 @@
             "id": "401932037",
             "weightClass": "Flyweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13904,7 +13910,7 @@
             "id": "401934079",
             "weightClass": "W Strawweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13931,7 +13937,7 @@
             "id": "401936142",
             "weightClass": "Welterweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13958,7 +13964,7 @@
             "id": "401938992",
             "weightClass": "W Bantamweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -13985,7 +13991,7 @@
             "id": "401938993",
             "weightClass": "Light Heavyweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14012,7 +14018,7 @@
             "id": "401945367",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14039,7 +14045,7 @@
             "id": "401945368",
             "weightClass": "Middleweight",
             "status": "scheduled",
-            "detail": "2/6 - 2:00 PM EST",
+            "detail": "2/6 - 5:00 PM EST",
             "method": null,
             "finish": null,
             "note": null,
@@ -14835,7 +14841,7 @@
         "id": "600063640",
         "name": "UFC Fight Night: Japan",
         "shortName": "UFC Fight Night",
-        "start": "2027-03-27T12:00Z",
+        "start": "2027-03-27T23:00Z",
         "status": "scheduled",
         "detail": "Scheduled",
         "timeValid": true,
@@ -14846,7 +14852,7 @@
             "id": "401942242",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "3/27 - 11:00 AM EDT",
+            "detail": "3/27 - 10:00 PM EDT",
             "method": null,
             "finish": null,
             "note": null,
@@ -14873,7 +14879,7 @@
             "id": "401942243",
             "weightClass": null,
             "status": "scheduled",
-            "detail": "3/27 - 8:00 AM EDT",
+            "detail": "3/27 - 7:00 PM EDT",
             "method": null,
             "finish": null,
             "note": null,
